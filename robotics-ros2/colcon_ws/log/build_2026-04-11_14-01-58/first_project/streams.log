@@ -1,0 +1,10 @@
+[0.014s] Invoking command in '/home/robotics/colcon_ws/build/first_project': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/robotics/colcon_ws/build/first_project -- -j22 -l22
+[0.084s] [ 50%] [32mBuilding CXX object CMakeFiles/odometer.dir/src/odometer.cpp.o[0m
+[0.277s] [01m[K/home/robotics/colcon_ws/src/first_project/src/odometer.cpp:8:10:[m[K [01;31m[Kfatal error: [m[Kbunker_msgs/msg/bunker_status.hpp: No such file or directory
+[0.277s]     8 | #include [01;31m[K"bunker_msgs/msg/bunker_status.hpp"[m[K           // ← snake_case
+[0.278s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[0.278s] compilation terminated.
+[0.288s] gmake[2]: *** [CMakeFiles/odometer.dir/build.make:76: CMakeFiles/odometer.dir/src/odometer.cpp.o] Error 1
+[0.289s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/odometer.dir/all] Error 2
+[0.289s] gmake: *** [Makefile:146: all] Error 2
+[0.293s] Invoked command in '/home/robotics/colcon_ws/build/first_project' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/robotics/colcon_ws/build/first_project -- -j22 -l22

@@ -1,0 +1,42 @@
+[0.020s] Invoking command in '/home/robotics/colcon_ws/build/custom_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/robotics/colcon_ws/src/custom_msgs -DCMAKE_INSTALL_PREFIX=/home/robotics/colcon_ws/install/custom_msgs
+[0.148s] -- The C compiler identification is GNU 11.4.0
+[0.256s] -- The CXX compiler identification is GNU 11.4.0
+[0.268s] -- Detecting C compiler ABI info
+[0.364s] -- Detecting C compiler ABI info - done
+[0.374s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.375s] -- Detecting C compile features
+[0.376s] -- Detecting C compile features - done
+[0.381s] -- Detecting CXX compiler ABI info
+[0.483s] -- Detecting CXX compiler ABI info - done
+[0.493s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.493s] -- Detecting CXX compile features
+[0.494s] -- Detecting CXX compile features - done
+[0.501s] -- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.694s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.830s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.936s] -- Added test 'lint_cmake' to check CMake code style
+[0.937s] -- Added test 'xmllint' to check XML markup files
+[0.939s] -- Configuring done
+[0.942s] -- Generating done
+[0.944s] -- Build files have been written to: /home/robotics/colcon_ws/build/custom_msgs
+[0.949s] Invoked command in '/home/robotics/colcon_ws/build/custom_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/robotics/colcon_ws/src/custom_msgs -DCMAKE_INSTALL_PREFIX=/home/robotics/colcon_ws/install/custom_msgs
+[0.952s] Invoking command in '/home/robotics/colcon_ws/build/custom_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/robotics/colcon_ws/build/custom_msgs -- -j22 -l22
+[1.004s] Invoked command in '/home/robotics/colcon_ws/build/custom_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/robotics/colcon_ws/build/custom_msgs -- -j22 -l22
+[1.005s] Invoking command in '/home/robotics/colcon_ws/build/custom_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/robotics/colcon_ws/build/custom_msgs
+[1.015s] -- Install configuration: ""
+[1.016s] -- Installing: /home/robotics/colcon_ws/install/custom_msgs/share/ament_index/resource_index/package_run_dependencies/custom_msgs
+[1.017s] -- Installing: /home/robotics/colcon_ws/install/custom_msgs/share/ament_index/resource_index/parent_prefix_path/custom_msgs
+[1.018s] -- Installing: /home/robotics/colcon_ws/install/custom_msgs/share/custom_msgs/environment/ament_prefix_path.sh
+[1.018s] -- Installing: /home/robotics/colcon_ws/install/custom_msgs/share/custom_msgs/environment/ament_prefix_path.dsv
+[1.018s] -- Installing: /home/robotics/colcon_ws/install/custom_msgs/share/custom_msgs/environment/path.sh
+[1.018s] -- Installing: /home/robotics/colcon_ws/install/custom_msgs/share/custom_msgs/environment/path.dsv
+[1.018s] -- Installing: /home/robotics/colcon_ws/install/custom_msgs/share/custom_msgs/local_setup.bash
+[1.019s] -- Installing: /home/robotics/colcon_ws/install/custom_msgs/share/custom_msgs/local_setup.sh
+[1.019s] -- Installing: /home/robotics/colcon_ws/install/custom_msgs/share/custom_msgs/local_setup.zsh
+[1.019s] -- Installing: /home/robotics/colcon_ws/install/custom_msgs/share/custom_msgs/local_setup.dsv
+[1.019s] -- Installing: /home/robotics/colcon_ws/install/custom_msgs/share/custom_msgs/package.dsv
+[1.019s] -- Installing: /home/robotics/colcon_ws/install/custom_msgs/share/ament_index/resource_index/packages/custom_msgs
+[1.019s] -- Installing: /home/robotics/colcon_ws/install/custom_msgs/share/custom_msgs/cmake/custom_msgsConfig.cmake
+[1.019s] -- Installing: /home/robotics/colcon_ws/install/custom_msgs/share/custom_msgs/cmake/custom_msgsConfig-version.cmake
+[1.019s] -- Installing: /home/robotics/colcon_ws/install/custom_msgs/share/custom_msgs/package.xml
+[1.022s] Invoked command in '/home/robotics/colcon_ws/build/custom_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/robotics/colcon_ws/build/custom_msgs

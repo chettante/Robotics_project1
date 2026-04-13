@@ -1,0 +1,1 @@
+[0mCMake Error: The source "/home/robotics/colcon_ws/src/bunker_msgs/CMakeLists.txt" does not match the source "/home/robotics/colcon_ws/src/custom_msgs/CMakeLists.txt" used to generate cache.  Re-run cmake with a different source directory.[0m

@@ -1,0 +1,37 @@
+[0.015s] Invoking command in '/home/robotics/colcon_ws/build/first_project': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/robotics/colcon_ws/build/first_project -- -j22 -l22
+[0.051s] -- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.201s] -- Found rclcpp: 16.0.18 (/opt/ros/humble/share/rclcpp/cmake)
+[0.237s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.239s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.246s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.257s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.272s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.306s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.307s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.471s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.527s] -- Found nav_msgs: 4.9.1 (/opt/ros/humble/share/nav_msgs/cmake)
+[0.555s] -- Found bunker_msgs: 0.1.0 (/home/robotics/colcon_ws/install/bunker_msgs/share/bunker_msgs/cmake)
+[0.571s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.647s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.647s] -- Configured cppcheck include dirs: 
+[0.647s] -- Configured cppcheck exclude dirs and/or files: 
+[0.647s] -- Added test 'lint_cmake' to check CMake code style
+[0.648s] -- Added test 'uncrustify' to check C / C++ code style
+[0.648s] -- Configured uncrustify additional arguments: 
+[0.648s] -- Added test 'xmllint' to check XML markup files
+[0.649s] -- Configuring done
+[0.663s] -- Generating done
+[0.667s] -- Build files have been written to: /home/robotics/colcon_ws/build/first_project
+[0.717s] [ 50%] [32mBuilding CXX object CMakeFiles/odometer.dir/src/odometer.cpp.o[0m
+[3.093s] [01m[K/home/robotics/colcon_ws/src/first_project/src/odometer.cpp:[m[K In constructor ‘[01m[KOdometer::Odometer()[m[K’:
+[3.093s] [01m[K/home/robotics/colcon_ws/src/first_project/src/odometer.cpp:24:66:[m[K [01;31m[Kerror: [m[K‘[01m[Kon_timer[m[K’ is not a member of ‘[01m[KOdometer[m[K’
+[3.093s]    24 |     timer_ = this->create_wall_timer(500ms, std::bind(&Odometer::[01;31m[Kon_timer[m[K, this));
+[3.093s]       |                                                                  [01;31m[K^~~~~~~~[m[K
+[3.093s] [01m[K/home/robotics/colcon_ws/src/first_project/src/odometer.cpp:[m[K In member function ‘[01m[Kvoid Odometer::topic_callback(const BunkerStatus&)[m[K’:
+[3.094s] [01m[K/home/robotics/colcon_ws/src/first_project/src/odometer.cpp:29:62:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kmsg[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[3.094s]    29 |   void topic_callback([01;35m[Kconst bunker_msgs::msg::BunkerStatus & msg[m[K)
+[3.094s]       |                       [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+[5.572s] gmake[2]: *** [CMakeFiles/odometer.dir/build.make:76: CMakeFiles/odometer.dir/src/odometer.cpp.o] Error 1
+[5.572s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/odometer.dir/all] Error 2
+[5.573s] gmake: *** [Makefile:146: all] Error 2
+[5.578s] Invoked command in '/home/robotics/colcon_ws/build/first_project' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/robotics/colcon_ws/build/first_project -- -j22 -l22

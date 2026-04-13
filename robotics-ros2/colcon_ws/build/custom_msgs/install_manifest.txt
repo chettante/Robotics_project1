@@ -1,0 +1,15 @@
+/home/robotics/colcon_ws/install/custom_msgs/share/ament_index/resource_index/package_run_dependencies/custom_msgs
+/home/robotics/colcon_ws/install/custom_msgs/share/ament_index/resource_index/parent_prefix_path/custom_msgs
+/home/robotics/colcon_ws/install/custom_msgs/share/custom_msgs/environment/ament_prefix_path.sh
+/home/robotics/colcon_ws/install/custom_msgs/share/custom_msgs/environment/ament_prefix_path.dsv
+/home/robotics/colcon_ws/install/custom_msgs/share/custom_msgs/environment/path.sh
+/home/robotics/colcon_ws/install/custom_msgs/share/custom_msgs/environment/path.dsv
+/home/robotics/colcon_ws/install/custom_msgs/share/custom_msgs/local_setup.bash
+/home/robotics/colcon_ws/install/custom_msgs/share/custom_msgs/local_setup.sh
+/home/robotics/colcon_ws/install/custom_msgs/share/custom_msgs/local_setup.zsh
+/home/robotics/colcon_ws/install/custom_msgs/share/custom_msgs/local_setup.dsv
+/home/robotics/colcon_ws/install/custom_msgs/share/custom_msgs/package.dsv
+/home/robotics/colcon_ws/install/custom_msgs/share/ament_index/resource_index/packages/custom_msgs
+/home/robotics/colcon_ws/install/custom_msgs/share/custom_msgs/cmake/custom_msgsConfig.cmake
+/home/robotics/colcon_ws/install/custom_msgs/share/custom_msgs/cmake/custom_msgsConfig-version.cmake
+/home/robotics/colcon_ws/install/custom_msgs/share/custom_msgs/package.xml

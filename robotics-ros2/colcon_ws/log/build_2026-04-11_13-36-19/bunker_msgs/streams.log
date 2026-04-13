@@ -1,0 +1,3 @@
+[0.017s] Invoking command in '/home/robotics/colcon_ws/build/bunker_msgs': /usr/bin/cmake /home/robotics/colcon_ws/src/bunker_msgs -DCMAKE_INSTALL_PREFIX=/home/robotics/colcon_ws/install/bunker_msgs
+[0.025s] [0mCMake Error: The source "/home/robotics/colcon_ws/src/bunker_msgs/CMakeLists.txt" does not match the source "/home/robotics/colcon_ws/src/custom_msgs/CMakeLists.txt" used to generate cache.  Re-run cmake with a different source directory.[0m
+[0.027s] Invoked command in '/home/robotics/colcon_ws/build/bunker_msgs' returned '1': /usr/bin/cmake /home/robotics/colcon_ws/src/bunker_msgs -DCMAKE_INSTALL_PREFIX=/home/robotics/colcon_ws/install/bunker_msgs

@@ -1,0 +1,42 @@
+[0.011s] Invoking command in '/home/robotics/colcon_ws/build/first_project': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/robotics/colcon_ws/src/first_project -DCMAKE_INSTALL_PREFIX=/home/robotics/colcon_ws/install/first_project
+[0.053s] -- The C compiler identification is GNU 11.4.0
+[0.088s] -- The CXX compiler identification is GNU 11.4.0
+[0.092s] -- Detecting C compiler ABI info
+[0.144s] -- Detecting C compiler ABI info - done
+[0.148s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.149s] -- Detecting C compile features
+[0.149s] -- Detecting C compile features - done
+[0.151s] -- Detecting CXX compiler ABI info
+[0.209s] -- Detecting CXX compiler ABI info - done
+[0.215s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.215s] -- Detecting CXX compile features
+[0.215s] -- Detecting CXX compile features - done
+[0.218s] -- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.318s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.388s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.439s] -- Added test 'lint_cmake' to check CMake code style
+[0.439s] -- Added test 'xmllint' to check XML markup files
+[0.440s] -- Configuring done
+[0.441s] -- Generating done
+[0.442s] -- Build files have been written to: /home/robotics/colcon_ws/build/first_project
+[0.446s] Invoked command in '/home/robotics/colcon_ws/build/first_project' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/robotics/colcon_ws/src/first_project -DCMAKE_INSTALL_PREFIX=/home/robotics/colcon_ws/install/first_project
+[0.448s] Invoking command in '/home/robotics/colcon_ws/build/first_project': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/robotics/colcon_ws/build/first_project -- -j22 -l22
+[0.479s] Invoked command in '/home/robotics/colcon_ws/build/first_project' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/robotics/colcon_ws/build/first_project -- -j22 -l22
+[0.487s] Invoking command in '/home/robotics/colcon_ws/build/first_project': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/robotics/colcon_ws/build/first_project
+[0.493s] -- Install configuration: ""
+[0.493s] -- Installing: /home/robotics/colcon_ws/install/first_project/share/ament_index/resource_index/package_run_dependencies/first_project
+[0.493s] -- Installing: /home/robotics/colcon_ws/install/first_project/share/ament_index/resource_index/parent_prefix_path/first_project
+[0.493s] -- Installing: /home/robotics/colcon_ws/install/first_project/share/first_project/environment/ament_prefix_path.sh
+[0.493s] -- Installing: /home/robotics/colcon_ws/install/first_project/share/first_project/environment/ament_prefix_path.dsv
+[0.493s] -- Installing: /home/robotics/colcon_ws/install/first_project/share/first_project/environment/path.sh
+[0.493s] -- Installing: /home/robotics/colcon_ws/install/first_project/share/first_project/environment/path.dsv
+[0.493s] -- Installing: /home/robotics/colcon_ws/install/first_project/share/first_project/local_setup.bash
+[0.493s] -- Installing: /home/robotics/colcon_ws/install/first_project/share/first_project/local_setup.sh
+[0.493s] -- Installing: /home/robotics/colcon_ws/install/first_project/share/first_project/local_setup.zsh
+[0.493s] -- Installing: /home/robotics/colcon_ws/install/first_project/share/first_project/local_setup.dsv
+[0.493s] -- Installing: /home/robotics/colcon_ws/install/first_project/share/first_project/package.dsv
+[0.493s] -- Installing: /home/robotics/colcon_ws/install/first_project/share/ament_index/resource_index/packages/first_project
+[0.493s] -- Installing: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/first_projectConfig.cmake
+[0.494s] -- Installing: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/first_projectConfig-version.cmake
+[0.494s] -- Installing: /home/robotics/colcon_ws/install/first_project/share/first_project/package.xml
+[0.495s] Invoked command in '/home/robotics/colcon_ws/build/first_project' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/robotics/colcon_ws/build/first_project
