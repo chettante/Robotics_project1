@@ -1,0 +1,10 @@
+[0.009s] Invoking command in '/home/robotics/colcon_ws/build/first_project': CMAKE_PREFIX_PATH=/home/robotics/colcon_ws/install/bunker_msgs:/home/robotics/colcon_ws/install/first_project:/home/robotics/colcon_ws/install/custom_msgs:/opt/ros/humble /usr/bin/cmake --build /home/robotics/colcon_ws/build/first_project -- -j22 -l22
+[0.054s] [ 50%] [32mBuilding CXX object CMakeFiles/odometer.dir/src/odometer.cpp.o[0m
+[0.171s] [01m[K/home/robotics/colcon_ws/src/first_project/src/odometer.cpp:9:10:[m[K [01;31m[Kfatal error: [m[Ktf2/LinearMath/Quaternion.h: No such file or directory
+[0.171s]     9 | #include [01;31m[K"tf2/LinearMath/Quaternion.h"[m[K
+[0.172s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[0.172s] compilation terminated.
+[0.181s] gmake[2]: *** [CMakeFiles/odometer.dir/build.make:76: CMakeFiles/odometer.dir/src/odometer.cpp.o] Error 1
+[0.181s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/odometer.dir/all] Error 2
+[0.181s] gmake: *** [Makefile:146: all] Error 2
+[0.184s] Invoked command in '/home/robotics/colcon_ws/build/first_project' returned '2': CMAKE_PREFIX_PATH=/home/robotics/colcon_ws/install/bunker_msgs:/home/robotics/colcon_ws/install/first_project:/home/robotics/colcon_ws/install/custom_msgs:/opt/ros/humble /usr/bin/cmake --build /home/robotics/colcon_ws/build/first_project -- -j22 -l22
