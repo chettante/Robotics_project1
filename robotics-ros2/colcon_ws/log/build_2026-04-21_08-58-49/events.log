@@ -1,0 +1,362 @@
+[0.000000] (-) TimerEvent: {}
+[0.001475] (bunker_msgs) JobQueued: {'identifier': 'bunker_msgs', 'dependencies': OrderedDict()}
+[0.001552] (first_project) JobQueued: {'identifier': 'first_project', 'dependencies': OrderedDict([('bunker_msgs', '/home/robotics/colcon_ws/install/bunker_msgs')])}
+[0.001614] (bunker_msgs) JobStarted: {'identifier': 'bunker_msgs'}
+[0.013917] (bunker_msgs) JobProgress: {'identifier': 'bunker_msgs', 'progress': 'cmake'}
+[0.015247] (bunker_msgs) JobProgress: {'identifier': 'bunker_msgs', 'progress': 'build'}
+[0.015372] (bunker_msgs) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/robotics/colcon_ws/build/bunker_msgs', '--', '-j22', '-l22'], 'cwd': '/home/robotics/colcon_ws/build/bunker_msgs', 'env': OrderedDict([('HOSTNAME', 'chetto-ThinkPad-P14s-Gen-5'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/robotics/colcon_ws/install/bunker_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/robotics'), ('OLDPWD', '/home/robotics'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/home/robotics/colcon_ws/install'), ('ROS_DISTRO', 'humble'), ('IGN_GAZEBO_MODEL_PATH', '/opt/ros/humble/share'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('GAZEBO_MODEL_PATH', '/opt/ros/humble/share'), ('ROS_LOCALHOST_ONLY', '0'), ('QT_X11_NO_MITSHM', '1'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('DISPLAY', ':1'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/robotics/colcon_ws/install/first_project:/home/robotics/colcon_ws/install/custom_msgs:/home/robotics/colcon_ws/install/bunker_msgs:/opt/ros/humble'), ('DEBIAN_FRONTEND', 'noninteractive'), ('IGN_GAZEBO_RESOURCE_PATH', '/opt/ros/humble/share'), ('GAZEBO_RESOURCE_PATH', '/opt/ros/humble/share'), ('PWD', '/home/robotics/colcon_ws/build/bunker_msgs'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/home/robotics/colcon_ws/install/bunker_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/robotics/colcon_ws/install/first_project:/home/robotics/colcon_ws/install/custom_msgs:/home/robotics/colcon_ws/install/bunker_msgs:/opt/ros/humble')]), 'shell': False}
+[0.099571] (-) TimerEvent: {}
+[0.101038] (bunker_msgs) StdoutLine: {'line': b'[ 10%] Built target bunker_msgs__rosidl_generator_c\n'}
+[0.101322] (bunker_msgs) StdoutLine: {'line': b'[ 12%] Built target bunker_msgs__cpp\n'}
+[0.112691] (bunker_msgs) StdoutLine: {'line': b'[ 12%] Built target ament_cmake_python_copy_bunker_msgs\n'}
+[0.130702] (bunker_msgs) StdoutLine: {'line': b'[ 23%] Built target bunker_msgs__rosidl_typesupport_fastrtps_c\n'}
+[0.131266] (bunker_msgs) StdoutLine: {'line': b'[ 34%] Built target bunker_msgs__rosidl_typesupport_c\n'}
+[0.131570] (bunker_msgs) StdoutLine: {'line': b'[ 44%] Built target bunker_msgs__rosidl_typesupport_introspection_c\n'}
+[0.136113] (bunker_msgs) StdoutLine: {'line': b'[ 55%] Built target bunker_msgs__rosidl_typesupport_introspection_cpp\n'}
+[0.142992] (bunker_msgs) StdoutLine: {'line': b'[ 65%] Built target bunker_msgs__rosidl_typesupport_fastrtps_cpp\n'}
+[0.145312] (bunker_msgs) StdoutLine: {'line': b'[ 76%] Built target bunker_msgs__rosidl_typesupport_cpp\n'}
+[0.180325] (bunker_msgs) StdoutLine: {'line': b'[ 76%] Built target bunker_msgs\n'}
+[0.199757] (-) TimerEvent: {}
+[0.212048] (bunker_msgs) StdoutLine: {'line': b'[ 78%] Built target bunker_msgs__py\n'}
+[0.250139] (bunker_msgs) StdoutLine: {'line': b'[ 87%] Built target bunker_msgs__rosidl_generator_py\n'}
+[0.285910] (bunker_msgs) StdoutLine: {'line': b'[ 91%] Built target bunker_msgs__rosidl_typesupport_introspection_c__pyext\n'}
+[0.286304] (bunker_msgs) StdoutLine: {'line': b'[100%] Built target bunker_msgs__rosidl_typesupport_fastrtps_c__pyext\n'}
+[0.286452] (bunker_msgs) StdoutLine: {'line': b'[100%] Built target bunker_msgs__rosidl_typesupport_c__pyext\n'}
+[0.299902] (-) TimerEvent: {}
+[0.365219] (bunker_msgs) StdoutLine: {'line': b'running egg_info\n'}
+[0.365808] (bunker_msgs) StdoutLine: {'line': b'writing bunker_msgs.egg-info/PKG-INFO\n'}
+[0.366136] (bunker_msgs) StdoutLine: {'line': b'writing dependency_links to bunker_msgs.egg-info/dependency_links.txt\n'}
+[0.366270] (bunker_msgs) StdoutLine: {'line': b'writing top-level names to bunker_msgs.egg-info/top_level.txt\n'}
+[0.368204] (bunker_msgs) StdoutLine: {'line': b"reading manifest file 'bunker_msgs.egg-info/SOURCES.txt'\n"}
+[0.368760] (bunker_msgs) StdoutLine: {'line': b"writing manifest file 'bunker_msgs.egg-info/SOURCES.txt'\n"}
+[0.400084] (-) TimerEvent: {}
+[0.406968] (bunker_msgs) StdoutLine: {'line': b'[100%] Built target ament_cmake_python_build_bunker_msgs_egg\n'}
+[0.426782] (bunker_msgs) CommandEnded: {'returncode': 0}
+[0.429556] (bunker_msgs) JobProgress: {'identifier': 'bunker_msgs', 'progress': 'install'}
+[0.443185] (bunker_msgs) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/robotics/colcon_ws/build/bunker_msgs'], 'cwd': '/home/robotics/colcon_ws/build/bunker_msgs', 'env': OrderedDict([('HOSTNAME', 'chetto-ThinkPad-P14s-Gen-5'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/robotics/colcon_ws/install/bunker_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/robotics'), ('OLDPWD', '/home/robotics'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/home/robotics/colcon_ws/install'), ('ROS_DISTRO', 'humble'), ('IGN_GAZEBO_MODEL_PATH', '/opt/ros/humble/share'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('GAZEBO_MODEL_PATH', '/opt/ros/humble/share'), ('ROS_LOCALHOST_ONLY', '0'), ('QT_X11_NO_MITSHM', '1'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('DISPLAY', ':1'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/robotics/colcon_ws/install/first_project:/home/robotics/colcon_ws/install/custom_msgs:/home/robotics/colcon_ws/install/bunker_msgs:/opt/ros/humble'), ('DEBIAN_FRONTEND', 'noninteractive'), ('IGN_GAZEBO_RESOURCE_PATH', '/opt/ros/humble/share'), ('GAZEBO_RESOURCE_PATH', '/opt/ros/humble/share'), ('PWD', '/home/robotics/colcon_ws/build/bunker_msgs'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/home/robotics/colcon_ws/install/bunker_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/robotics/colcon_ws/install/first_project:/home/robotics/colcon_ws/install/custom_msgs:/home/robotics/colcon_ws/install/bunker_msgs:/opt/ros/humble')]), 'shell': False}
+[0.456618] (bunker_msgs) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[0.457131] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/share/ament_index/resource_index/rosidl_interfaces/bunker_msgs\n'}
+[0.457305] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs\n'}
+[0.457465] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg\n'}
+[0.457721] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/bunker_actuator_state.h\n'}
+[0.457895] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/bunker_status.h\n'}
+[0.458085] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/rosidl_generator_c__visibility_control.h\n'}
+[0.458219] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/bunker_rc_state.h\n'}
+[0.458372] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail\n'}
+[0.458478] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_actuator_state__type_support.h\n'}
+[0.458709] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_rc_state__type_support.h\n'}
+[0.458938] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_actuator_state__struct.h\n'}
+[0.459055] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_status__struct.h\n'}
+[0.459134] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_status__type_support.h\n'}
+[0.459517] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_actuator_state__functions.h\n'}
+[0.459700] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_status__functions.h\n'}
+[0.459848] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_status__functions.c\n'}
+[0.459945] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_rc_state__functions.c\n'}
+[0.460018] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_rc_state__functions.h\n'}
+[0.460134] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_rc_state__struct.h\n'}
+[0.460206] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_actuator_state__functions.c\n'}
+[0.460557] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/share/bunker_msgs/environment/library_path.sh\n'}
+[0.460685] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/share/bunker_msgs/environment/library_path.dsv\n'}
+[0.461100] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/lib/libbunker_msgs__rosidl_generator_c.so\n'}
+[0.461195] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs\n'}
+[0.461301] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg\n'}
+[0.461432] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[0.461508] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail\n'}
+[0.461654] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_rc_state__rosidl_typesupport_fastrtps_c.h\n'}
+[0.461994] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_status__rosidl_typesupport_fastrtps_c.h\n'}
+[0.462157] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_actuator_state__rosidl_typesupport_fastrtps_c.h\n'}
+[0.462244] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/lib/libbunker_msgs__rosidl_typesupport_fastrtps_c.so\n'}
+[0.462326] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs\n'}
+[0.462554] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg\n'}
+[0.462633] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/bunker_rc_state.hpp\n'}
+[0.462709] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[0.462784] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/bunker_actuator_state.hpp\n'}
+[0.462857] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/bunker_status.hpp\n'}
+[0.462990] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail\n'}
+[0.463077] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_status__traits.hpp\n'}
+[0.463151] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_actuator_state__struct.hpp\n'}
+[0.463221] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_status__struct.hpp\n'}
+[0.463290] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_rc_state__struct.hpp\n'}
+[0.463358] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_status__type_support.hpp\n'}
+[0.463439] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_rc_state__type_support.hpp\n'}
+[0.463509] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_actuator_state__builder.hpp\n'}
+[0.463575] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_status__builder.hpp\n'}
+[0.463641] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_actuator_state__type_support.hpp\n'}
+[0.463715] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_rc_state__builder.hpp\n'}
+[0.463785] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_rc_state__traits.hpp\n'}
+[0.463853] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_actuator_state__traits.hpp\n'}
+[0.463983] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs\n'}
+[0.464052] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg\n'}
+[0.464119] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[0.464190] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail\n'}
+[0.464259] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_status__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.464365] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_rc_state__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.464565] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_actuator_state__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.464652] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/dds_fastrtps\n'}
+[0.464729] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/lib/libbunker_msgs__rosidl_typesupport_fastrtps_cpp.so\n'}
+[0.464804] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs\n'}
+[0.464885] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg\n'}
+[0.464957] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[0.465027] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail\n'}
+[0.465097] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_rc_state__rosidl_typesupport_introspection_c.h\n'}
+[0.465171] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_status__type_support.c\n'}
+[0.465240] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_actuator_state__type_support.c\n'}
+[0.465628] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_actuator_state__rosidl_typesupport_introspection_c.h\n'}
+[0.465742] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_rc_state__type_support.c\n'}
+[0.465824] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_status__rosidl_typesupport_introspection_c.h\n'}
+[0.465901] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/lib/libbunker_msgs__rosidl_typesupport_introspection_c.so\n'}
+[0.465977] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/lib/libbunker_msgs__rosidl_typesupport_c.so\n'}
+[0.466294] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs\n'}
+[0.466423] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg\n'}
+[0.466500] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail\n'}
+[0.466572] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_status__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.466642] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_rc_state__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.466711] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_actuator_state__type_support.cpp\n'}
+[0.466793] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_actuator_state__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.466863] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_rc_state__type_support.cpp\n'}
+[0.466928] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_status__type_support.cpp\n'}
+[0.466994] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/lib/libbunker_msgs__rosidl_typesupport_introspection_cpp.so\n'}
+[0.467136] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/lib/libbunker_msgs__rosidl_typesupport_cpp.so\n'}
+[0.467204] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/share/bunker_msgs/environment/pythonpath.sh\n'}
+[0.467278] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/share/bunker_msgs/environment/pythonpath.dsv\n'}
+[0.467343] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs-0.1.0-py3.10.egg-info\n'}
+[0.467416] (bunker_msgs) StdoutLine: {'line': b'-- Installing: /home/robotics/colcon_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs-0.1.0-py3.10.egg-info/SOURCES.txt\n'}
+[0.467481] (bunker_msgs) StdoutLine: {'line': b'-- Installing: /home/robotics/colcon_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs-0.1.0-py3.10.egg-info/top_level.txt\n'}
+[0.467547] (bunker_msgs) StdoutLine: {'line': b'-- Installing: /home/robotics/colcon_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs-0.1.0-py3.10.egg-info/PKG-INFO\n'}
+[0.467683] (bunker_msgs) StdoutLine: {'line': b'-- Installing: /home/robotics/colcon_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs-0.1.0-py3.10.egg-info/dependency_links.txt\n'}
+[0.467754] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs\n'}
+[0.467821] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs/bunker_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[0.467890] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs/_bunker_msgs_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[0.467957] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs/bunker_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[0.468023] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs/libbunker_msgs__rosidl_generator_py.so\n'}
+[0.468091] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs/_bunker_msgs_s.ep.rosidl_typesupport_c.c\n'}
+[0.468190] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs/__init__.py\n'}
+[0.468258] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs/bunker_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[0.468324] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs/msg\n'}
+[0.468395] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs/msg/_bunker_actuator_state_s.c\n'}
+[0.468458] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs/msg/_bunker_rc_state_s.c\n'}
+[0.468525] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs/msg/_bunker_status_s.c\n'}
+[0.468589] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs/msg/_bunker_status.py\n'}
+[0.468655] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs/msg/_bunker_rc_state.py\n'}
+[0.468979] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs/msg/__init__.py\n'}
+[0.469113] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs/msg/_bunker_actuator_state.py\n'}
+[0.469195] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs/_bunker_msgs_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[0.500196] (-) TimerEvent: {}
+[0.504197] (bunker_msgs) StdoutLine: {'line': b"Listing '/home/robotics/colcon_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs'...\n"}
+[0.504497] (bunker_msgs) StdoutLine: {'line': b"Listing '/home/robotics/colcon_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs/msg'...\n"}
+[0.510363] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs/bunker_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[0.511104] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs/bunker_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[0.511490] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs/bunker_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[0.511645] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/lib/libbunker_msgs__rosidl_generator_py.so\n'}
+[0.511929] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/share/bunker_msgs/msg/BunkerActuatorState.idl\n'}
+[0.513683] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/share/bunker_msgs/msg/BunkerRCState.idl\n'}
+[0.513899] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/share/bunker_msgs/msg/BunkerStatus.idl\n'}
+[0.514240] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/share/bunker_msgs/msg/BunkerActuatorState.msg\n'}
+[0.514436] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/share/bunker_msgs/msg/BunkerRCState.msg\n'}
+[0.514573] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/share/bunker_msgs/msg/BunkerStatus.msg\n'}
+[0.514695] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/share/ament_index/resource_index/package_run_dependencies/bunker_msgs\n'}
+[0.514834] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/share/ament_index/resource_index/parent_prefix_path/bunker_msgs\n'}
+[0.514947] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/share/bunker_msgs/environment/ament_prefix_path.sh\n'}
+[0.515051] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/share/bunker_msgs/environment/ament_prefix_path.dsv\n'}
+[0.515153] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/share/bunker_msgs/environment/path.sh\n'}
+[0.515257] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/share/bunker_msgs/environment/path.dsv\n'}
+[0.515360] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/share/bunker_msgs/local_setup.bash\n'}
+[0.515477] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/share/bunker_msgs/local_setup.sh\n'}
+[0.515579] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/share/bunker_msgs/local_setup.zsh\n'}
+[0.515690] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/share/bunker_msgs/local_setup.dsv\n'}
+[0.515975] (bunker_msgs) StdoutLine: {'line': b'-- Installing: /home/robotics/colcon_ws/install/bunker_msgs/share/bunker_msgs/package.dsv\n'}
+[0.516097] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/share/ament_index/resource_index/packages/bunker_msgs\n'}
+[0.516202] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/share/bunker_msgs/cmake/export_bunker_msgs__rosidl_generator_cExport.cmake\n'}
+[0.516308] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/share/bunker_msgs/cmake/export_bunker_msgs__rosidl_generator_cExport-noconfig.cmake\n'}
+[0.516427] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/share/bunker_msgs/cmake/export_bunker_msgs__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[0.516532] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/share/bunker_msgs/cmake/export_bunker_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[0.516638] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/share/bunker_msgs/cmake/export_bunker_msgs__rosidl_generator_cppExport.cmake\n'}
+[0.516759] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/share/bunker_msgs/cmake/export_bunker_msgs__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[0.517004] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/share/bunker_msgs/cmake/export_bunker_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[0.517130] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/share/bunker_msgs/cmake/bunker_msgs__rosidl_typesupport_introspection_cExport.cmake\n'}
+[0.517245] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/share/bunker_msgs/cmake/bunker_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[0.517484] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/share/bunker_msgs/cmake/bunker_msgs__rosidl_typesupport_cExport.cmake\n'}
+[0.517596] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/share/bunker_msgs/cmake/bunker_msgs__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[0.517706] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/share/bunker_msgs/cmake/bunker_msgs__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[0.517851] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/share/bunker_msgs/cmake/bunker_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[0.517957] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/share/bunker_msgs/cmake/bunker_msgs__rosidl_typesupport_cppExport.cmake\n'}
+[0.518460] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/share/bunker_msgs/cmake/bunker_msgs__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[0.519532] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/share/bunker_msgs/cmake/export_bunker_msgs__rosidl_generator_pyExport.cmake\n'}
+[0.519754] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/share/bunker_msgs/cmake/export_bunker_msgs__rosidl_generator_pyExport-noconfig.cmake\n'}
+[0.520056] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/share/bunker_msgs/cmake/rosidl_cmake-extras.cmake\n'}
+[0.520313] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/share/bunker_msgs/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[0.520525] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/share/bunker_msgs/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[0.520788] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/share/bunker_msgs/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[0.521104] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/share/bunker_msgs/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[0.521297] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/share/bunker_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[0.521630] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/share/bunker_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[0.522001] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/share/bunker_msgs/cmake/bunker_msgsConfig.cmake\n'}
+[0.522243] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/share/bunker_msgs/cmake/bunker_msgsConfig-version.cmake\n'}
+[0.522444] (bunker_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/bunker_msgs/share/bunker_msgs/package.xml\n'}
+[0.522571] (bunker_msgs) CommandEnded: {'returncode': 0}
+[0.546324] (bunker_msgs) JobEnded: {'identifier': 'bunker_msgs', 'rc': 0}
+[0.547968] (first_project) JobStarted: {'identifier': 'first_project'}
+[0.561794] (first_project) JobProgress: {'identifier': 'first_project', 'progress': 'cmake'}
+[0.563297] (first_project) JobProgress: {'identifier': 'first_project', 'progress': 'build'}
+[0.563755] (first_project) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/robotics/colcon_ws/build/first_project', '--', '-j22', '-l22'], 'cwd': '/home/robotics/colcon_ws/build/first_project', 'env': OrderedDict([('HOSTNAME', 'chetto-ThinkPad-P14s-Gen-5'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/robotics/colcon_ws/install/bunker_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/robotics'), ('OLDPWD', '/home/robotics'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/home/robotics/colcon_ws/install'), ('ROS_DISTRO', 'humble'), ('IGN_GAZEBO_MODEL_PATH', '/opt/ros/humble/share'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('GAZEBO_MODEL_PATH', '/opt/ros/humble/share'), ('ROS_LOCALHOST_ONLY', '0'), ('QT_X11_NO_MITSHM', '1'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('DISPLAY', ':1'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/robotics/colcon_ws/install/first_project:/home/robotics/colcon_ws/install/custom_msgs:/home/robotics/colcon_ws/install/bunker_msgs:/opt/ros/humble'), ('DEBIAN_FRONTEND', 'noninteractive'), ('IGN_GAZEBO_RESOURCE_PATH', '/opt/ros/humble/share'), ('GAZEBO_RESOURCE_PATH', '/opt/ros/humble/share'), ('PWD', '/home/robotics/colcon_ws/build/first_project'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/home/robotics/colcon_ws/install/bunker_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/robotics/colcon_ws/install/bunker_msgs:/home/robotics/colcon_ws/install/first_project:/home/robotics/colcon_ws/install/custom_msgs:/opt/ros/humble')]), 'shell': False}
+[0.600362] (-) TimerEvent: {}
+[0.638365] (first_project) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target odometer\x1b[0m\n'}
+[0.671524] (first_project) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/odometer.dir/src/odometer.cpp.o\x1b[0m\n'}
+[0.700586] (-) TimerEvent: {}
+[0.801145] (-) TimerEvent: {}
+[0.901735] (-) TimerEvent: {}
+[1.002285] (-) TimerEvent: {}
+[1.102914] (-) TimerEvent: {}
+[1.203538] (-) TimerEvent: {}
+[1.304215] (-) TimerEvent: {}
+[1.404881] (-) TimerEvent: {}
+[1.505476] (-) TimerEvent: {}
+[1.606054] (-) TimerEvent: {}
+[1.706865] (-) TimerEvent: {}
+[1.807506] (-) TimerEvent: {}
+[1.908007] (-) TimerEvent: {}
+[2.008545] (-) TimerEvent: {}
+[2.109079] (-) TimerEvent: {}
+[2.209597] (-) TimerEvent: {}
+[2.310110] (-) TimerEvent: {}
+[2.410632] (-) TimerEvent: {}
+[2.511363] (-) TimerEvent: {}
+[2.611940] (-) TimerEvent: {}
+[2.712453] (-) TimerEvent: {}
+[2.812975] (-) TimerEvent: {}
+[2.913494] (-) TimerEvent: {}
+[3.014003] (-) TimerEvent: {}
+[3.114520] (-) TimerEvent: {}
+[3.215038] (-) TimerEvent: {}
+[3.315523] (-) TimerEvent: {}
+[3.416052] (-) TimerEvent: {}
+[3.516596] (-) TimerEvent: {}
+[3.617101] (-) TimerEvent: {}
+[3.717692] (-) TimerEvent: {}
+[3.818212] (-) TimerEvent: {}
+[3.918729] (-) TimerEvent: {}
+[4.019239] (-) TimerEvent: {}
+[4.119903] (-) TimerEvent: {}
+[4.220454] (-) TimerEvent: {}
+[4.320948] (-) TimerEvent: {}
+[4.421460] (-) TimerEvent: {}
+[4.521960] (-) TimerEvent: {}
+[4.622481] (-) TimerEvent: {}
+[4.722983] (-) TimerEvent: {}
+[4.823525] (-) TimerEvent: {}
+[4.924022] (-) TimerEvent: {}
+[5.024593] (-) TimerEvent: {}
+[5.125105] (-) TimerEvent: {}
+[5.225632] (-) TimerEvent: {}
+[5.326141] (-) TimerEvent: {}
+[5.426794] (-) TimerEvent: {}
+[5.527361] (-) TimerEvent: {}
+[5.627862] (-) TimerEvent: {}
+[5.728429] (-) TimerEvent: {}
+[5.828944] (-) TimerEvent: {}
+[5.929473] (-) TimerEvent: {}
+[6.029984] (-) TimerEvent: {}
+[6.130502] (-) TimerEvent: {}
+[6.230999] (-) TimerEvent: {}
+[6.331542] (-) TimerEvent: {}
+[6.432074] (-) TimerEvent: {}
+[6.532624] (-) TimerEvent: {}
+[6.633122] (-) TimerEvent: {}
+[6.733682] (-) TimerEvent: {}
+[6.834187] (-) TimerEvent: {}
+[6.934746] (-) TimerEvent: {}
+[7.035293] (-) TimerEvent: {}
+[7.135827] (-) TimerEvent: {}
+[7.236332] (-) TimerEvent: {}
+[7.336837] (-) TimerEvent: {}
+[7.437348] (-) TimerEvent: {}
+[7.537891] (-) TimerEvent: {}
+[7.638458] (-) TimerEvent: {}
+[7.738991] (-) TimerEvent: {}
+[7.839512] (-) TimerEvent: {}
+[7.940037] (-) TimerEvent: {}
+[8.040555] (-) TimerEvent: {}
+[8.141049] (-) TimerEvent: {}
+[8.241591] (-) TimerEvent: {}
+[8.342097] (-) TimerEvent: {}
+[8.442612] (-) TimerEvent: {}
+[8.543112] (-) TimerEvent: {}
+[8.643728] (-) TimerEvent: {}
+[8.744234] (-) TimerEvent: {}
+[8.844771] (-) TimerEvent: {}
+[8.945285] (-) TimerEvent: {}
+[9.045854] (-) TimerEvent: {}
+[9.146424] (-) TimerEvent: {}
+[9.246975] (-) TimerEvent: {}
+[9.347512] (-) TimerEvent: {}
+[9.448000] (-) TimerEvent: {}
+[9.548511] (-) TimerEvent: {}
+[9.648992] (-) TimerEvent: {}
+[9.749527] (-) TimerEvent: {}
+[9.850026] (-) TimerEvent: {}
+[9.950511] (-) TimerEvent: {}
+[10.051009] (-) TimerEvent: {}
+[10.151578] (-) TimerEvent: {}
+[10.252059] (-) TimerEvent: {}
+[10.352543] (-) TimerEvent: {}
+[10.453001] (-) TimerEvent: {}
+[10.553500] (-) TimerEvent: {}
+[10.654009] (-) TimerEvent: {}
+[10.754500] (-) TimerEvent: {}
+[10.854979] (-) TimerEvent: {}
+[10.955482] (-) TimerEvent: {}
+[11.055944] (-) TimerEvent: {}
+[11.156479] (-) TimerEvent: {}
+[11.256989] (-) TimerEvent: {}
+[11.357507] (-) TimerEvent: {}
+[11.457990] (-) TimerEvent: {}
+[11.558465] (-) TimerEvent: {}
+[11.658961] (-) TimerEvent: {}
+[11.759535] (-) TimerEvent: {}
+[11.860022] (-) TimerEvent: {}
+[11.960531] (-) TimerEvent: {}
+[12.061038] (-) TimerEvent: {}
+[12.161527] (-) TimerEvent: {}
+[12.262014] (-) TimerEvent: {}
+[12.362509] (-) TimerEvent: {}
+[12.463014] (-) TimerEvent: {}
+[12.563561] (-) TimerEvent: {}
+[12.664101] (-) TimerEvent: {}
+[12.764652] (-) TimerEvent: {}
+[12.865193] (-) TimerEvent: {}
+[12.965738] (-) TimerEvent: {}
+[13.066320] (-) TimerEvent: {}
+[13.147585] (first_project) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable odometer\x1b[0m\n'}
+[13.166479] (-) TimerEvent: {}
+[13.266985] (-) TimerEvent: {}
+[13.367512] (-) TimerEvent: {}
+[13.468027] (-) TimerEvent: {}
+[13.568539] (-) TimerEvent: {}
+[13.669059] (-) TimerEvent: {}
+[13.769586] (-) TimerEvent: {}
+[13.870112] (-) TimerEvent: {}
+[13.872934] (first_project) StdoutLine: {'line': b'[100%] Built target odometer\n'}
+[13.887645] (first_project) CommandEnded: {'returncode': 0}
+[13.889404] (first_project) JobProgress: {'identifier': 'first_project', 'progress': 'install'}
+[13.889475] (first_project) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/robotics/colcon_ws/build/first_project'], 'cwd': '/home/robotics/colcon_ws/build/first_project', 'env': OrderedDict([('HOSTNAME', 'chetto-ThinkPad-P14s-Gen-5'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/robotics/colcon_ws/install/bunker_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/robotics'), ('OLDPWD', '/home/robotics'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/home/robotics/colcon_ws/install'), ('ROS_DISTRO', 'humble'), ('IGN_GAZEBO_MODEL_PATH', '/opt/ros/humble/share'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('GAZEBO_MODEL_PATH', '/opt/ros/humble/share'), ('ROS_LOCALHOST_ONLY', '0'), ('QT_X11_NO_MITSHM', '1'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('DISPLAY', ':1'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/robotics/colcon_ws/install/first_project:/home/robotics/colcon_ws/install/custom_msgs:/home/robotics/colcon_ws/install/bunker_msgs:/opt/ros/humble'), ('DEBIAN_FRONTEND', 'noninteractive'), ('IGN_GAZEBO_RESOURCE_PATH', '/opt/ros/humble/share'), ('GAZEBO_RESOURCE_PATH', '/opt/ros/humble/share'), ('PWD', '/home/robotics/colcon_ws/build/first_project'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/home/robotics/colcon_ws/install/bunker_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/robotics/colcon_ws/install/bunker_msgs:/home/robotics/colcon_ws/install/first_project:/home/robotics/colcon_ws/install/custom_msgs:/opt/ros/humble')]), 'shell': False}
+[13.901956] (first_project) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[13.902172] (first_project) StdoutLine: {'line': b'-- Installing: /home/robotics/colcon_ws/install/first_project/lib/first_project/odometer\n'}
+[13.910305] (first_project) StdoutLine: {'line': b'-- Set runtime path of "/home/robotics/colcon_ws/install/first_project/lib/first_project/odometer" to ""\n'}
+[13.910498] (first_project) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/ament_index/resource_index/package_run_dependencies/first_project\n'}
+[13.910581] (first_project) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/ament_index/resource_index/parent_prefix_path/first_project\n'}
+[13.911017] (first_project) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/environment/ament_prefix_path.sh\n'}
+[13.911150] (first_project) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/environment/ament_prefix_path.dsv\n'}
+[13.911223] (first_project) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/environment/path.sh\n'}
+[13.911288] (first_project) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/environment/path.dsv\n'}
+[13.911349] (first_project) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/local_setup.bash\n'}
+[13.911425] (first_project) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/local_setup.sh\n'}
+[13.911487] (first_project) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/local_setup.zsh\n'}
+[13.911547] (first_project) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/local_setup.dsv\n'}
+[13.911603] (first_project) StdoutLine: {'line': b'-- Installing: /home/robotics/colcon_ws/install/first_project/share/first_project/package.dsv\n'}
+[13.911662] (first_project) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/ament_index/resource_index/packages/first_project\n'}
+[13.911723] (first_project) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/first_projectConfig.cmake\n'}
+[13.911782] (first_project) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/first_projectConfig-version.cmake\n'}
+[13.911838] (first_project) StdoutLine: {'line': b'-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/package.xml\n'}
+[13.913903] (first_project) CommandEnded: {'returncode': 0}
+[13.928575] (first_project) JobEnded: {'identifier': 'first_project', 'rc': 0}
+[13.929769] (-) EventReactorShutdown: {}

@@ -1,0 +1,11 @@
+[01m[K/home/robotics/colcon_ws/src/first_project/src/odometer.cpp:[m[K In member function ‘[01m[Kvoid Odometer::topic_callback(const BunkerStatus&)[m[K’:
+[01m[K/home/robotics/colcon_ws/src/first_project/src/odometer.cpp:47:27:[m[K [01;31m[Kerror: [m[K‘[01m[Kv[m[K’ was not declared in this scope
+   47 | st double k1_x   = [01;31m[Kv[m[K * std::cos(yaw0);
+      |                    [01;31m[K^[m[K
+
+[01m[K/home/robotics/colcon_ws/src/first_project/src/odometer.cpp:49:27:[m[K [01;31m[Kerror: [m[K‘[01m[Kw[m[K’ was not declared in this scope
+   49 |     const double k1_yaw = [01;31m[Kw[m[K;
+      |                           [01;31m[K^[m[K
+gmake[2]: *** [CMakeFiles/odometer.dir/build.make:76: CMakeFiles/odometer.dir/src/odometer.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/odometer.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

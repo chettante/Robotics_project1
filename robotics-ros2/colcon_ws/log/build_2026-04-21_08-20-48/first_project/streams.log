@@ -1,0 +1,30 @@
+[0.015s] Invoking command in '/home/robotics/colcon_ws/build/first_project': CMAKE_PREFIX_PATH=/home/robotics/colcon_ws/install/bunker_msgs:/home/robotics/colcon_ws/install/first_project:/home/robotics/colcon_ws/install/custom_msgs:/opt/ros/humble /usr/bin/cmake --build /home/robotics/colcon_ws/build/first_project -- -j22 -l22
+[0.082s] [35m[1mConsolidate compiler generated dependencies of target odometer[0m
+[0.106s] [ 50%] [32mBuilding CXX object CMakeFiles/odometer.dir/src/odometer.cpp.o[0m
+[2.511s] [01m[K/home/robotics/colcon_ws/src/first_project/src/odometer.cpp:[m[K In constructor ‘[01m[KOdometer::Odometer()[m[K’:
+[2.512s] [01m[K/home/robotics/colcon_ws/src/first_project/src/odometer.cpp:38:10:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kodom_initialized_[m[K’ [[01;35m[K-Wunused-variable[m[K]
+[2.512s]    38 |     bool [01;35m[Kodom_initialized_[m[K = false;
+[2.512s]       |          [01;35m[K^~~~~~~~~~~~~~~~~[m[K
+[9.487s] [100%] [32m[1mLinking CXX executable odometer[0m
+[10.130s] [100%] Built target odometer
+[10.144s] Invoked command in '/home/robotics/colcon_ws/build/first_project' returned '0': CMAKE_PREFIX_PATH=/home/robotics/colcon_ws/install/bunker_msgs:/home/robotics/colcon_ws/install/first_project:/home/robotics/colcon_ws/install/custom_msgs:/opt/ros/humble /usr/bin/cmake --build /home/robotics/colcon_ws/build/first_project -- -j22 -l22
+[10.146s] Invoking command in '/home/robotics/colcon_ws/build/first_project': CMAKE_PREFIX_PATH=/home/robotics/colcon_ws/install/bunker_msgs:/home/robotics/colcon_ws/install/first_project:/home/robotics/colcon_ws/install/custom_msgs:/opt/ros/humble /usr/bin/cmake --install /home/robotics/colcon_ws/build/first_project
+[10.156s] -- Install configuration: ""
+[10.156s] -- Installing: /home/robotics/colcon_ws/install/first_project/lib/first_project/odometer
+[10.164s] -- Set runtime path of "/home/robotics/colcon_ws/install/first_project/lib/first_project/odometer" to ""
+[10.164s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/ament_index/resource_index/package_run_dependencies/first_project
+[10.164s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/ament_index/resource_index/parent_prefix_path/first_project
+[10.165s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/environment/ament_prefix_path.sh
+[10.165s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/environment/ament_prefix_path.dsv
+[10.165s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/environment/path.sh
+[10.165s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/environment/path.dsv
+[10.165s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/local_setup.bash
+[10.165s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/local_setup.sh
+[10.165s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/local_setup.zsh
+[10.165s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/local_setup.dsv
+[10.166s] -- Installing: /home/robotics/colcon_ws/install/first_project/share/first_project/package.dsv
+[10.166s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/ament_index/resource_index/packages/first_project
+[10.166s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/first_projectConfig.cmake
+[10.166s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/first_projectConfig-version.cmake
+[10.166s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/package.xml
+[10.168s] Invoked command in '/home/robotics/colcon_ws/build/first_project' returned '0': CMAKE_PREFIX_PATH=/home/robotics/colcon_ws/install/bunker_msgs:/home/robotics/colcon_ws/install/first_project:/home/robotics/colcon_ws/install/custom_msgs:/opt/ros/humble /usr/bin/cmake --install /home/robotics/colcon_ws/build/first_project

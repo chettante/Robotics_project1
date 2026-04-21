@@ -12,7 +12,9 @@
   <depend>rclcpp</depend>        <!-- ← aggiunto -->
   <depend>nav_msgs</depend>      <!-- ← aggiunto -->
   <depend>bunker_msgs</depend>   <!-- ← aggiunto -->
-  
+  <depend>tf2</depend>           <!-- ← aggiunto -->
+  <depend>std_srvs</depend>      <!-- ← aggiunto -->
+
   <test_depend>ament_lint_auto</test_depend>
   <test_depend>ament_lint_common</test_depend>
 

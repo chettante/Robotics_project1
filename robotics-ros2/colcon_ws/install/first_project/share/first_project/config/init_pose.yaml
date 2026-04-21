@@ -1,0 +1,5 @@
+odometer:
+  ros__parameters:
+    init_x:   11.272850506326176
+    init_y:   -7.157795252700934
+    init_yaw: 2.136

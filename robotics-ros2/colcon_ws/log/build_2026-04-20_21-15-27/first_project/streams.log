@@ -1,0 +1,16 @@
+[0.015s] Invoking command in '/home/robotics/colcon_ws/build/first_project': CMAKE_PREFIX_PATH=/home/robotics/colcon_ws/install/bunker_msgs:/home/robotics/colcon_ws/install/first_project:/home/robotics/colcon_ws/install/custom_msgs:/opt/ros/humble /usr/bin/cmake --build /home/robotics/colcon_ws/build/first_project -- -j22 -l22
+[0.074s] [35m[1mConsolidate compiler generated dependencies of target odometer[0m
+[0.098s] [ 50%] [32mBuilding CXX object CMakeFiles/odometer.dir/src/odometer.cpp.o[0m
+[2.427s] [01m[K/home/robotics/colcon_ws/src/first_project/src/odometer.cpp:[m[K In member function ‘[01m[Kvoid Odometer::topic_callback(const BunkerStatus&)[m[K’:
+[2.427s] [01m[K/home/robotics/colcon_ws/src/first_project/src/odometer.cpp:94:37:[m[K [01;31m[Kerror: [m[K‘[01m[Klinear_velocity[m[K’ was not declared in this scope
+[2.427s]    94 | t.twist.linear.x = [01;31m[Klinear_velocity[m[K;
+[2.428s]       |                    [01;31m[K^~~~~~~~~~~~~~~[m[K
+[2.428s] 
+[2.437s] [01m[K/home/robotics/colcon_ws/src/first_project/src/odometer.cpp:99:38:[m[K [01;31m[Kerror: [m[K‘[01m[Kangular_velocity[m[K’ was not declared in this scope
+[2.437s]    99 | .twist.angular.z = [01;31m[Kangular_velocity[m[K;
+[2.438s]       |                    [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[2.438s] 
+[4.991s] gmake[2]: *** [CMakeFiles/odometer.dir/build.make:76: CMakeFiles/odometer.dir/src/odometer.cpp.o] Error 1
+[4.991s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/odometer.dir/all] Error 2
+[4.992s] gmake: *** [Makefile:146: all] Error 2
+[4.996s] Invoked command in '/home/robotics/colcon_ws/build/first_project' returned '2': CMAKE_PREFIX_PATH=/home/robotics/colcon_ws/install/bunker_msgs:/home/robotics/colcon_ws/install/first_project:/home/robotics/colcon_ws/install/custom_msgs:/opt/ros/humble /usr/bin/cmake --build /home/robotics/colcon_ws/build/first_project -- -j22 -l22

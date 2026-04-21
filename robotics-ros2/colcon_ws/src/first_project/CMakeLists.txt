@@ -11,6 +11,8 @@ find_package(ament_cmake REQUIRED)
 find_package(rclcpp REQUIRED)          # ← aggiunto
 find_package(nav_msgs REQUIRED)        # ← aggiunto
 find_package(bunker_msgs REQUIRED)     # ← aggiunto
+find_package(tf2_ros REQUIRED)         # ← aggiunto
+find_package(std_srvs REQUIRED)        # ← aggiunto
 
 # uncomment the following section in order to fill in
 # further dependencies manually.
@@ -22,7 +24,7 @@ add_executable(odometer src/odometer.cpp)
 
 # Aggiungo dipendenze
 
-ament_target_dependencies(odometer rclcpp nav_msgs bunker_msgs)  # ← aggiunto
+ament_target_dependencies(odometer rclcpp nav_msgs bunker_msgs tf2_ros std_srvs)  # ← aggiunto
 
 # Installo eseguibile
 

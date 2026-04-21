@@ -1,0 +1,26 @@
+[0.018s] Invoking command in '/home/robotics/colcon_ws/build/first_project': CMAKE_PREFIX_PATH=/home/robotics/colcon_ws/install/bunker_msgs:/home/robotics/colcon_ws/install/first_project:/home/robotics/colcon_ws/install/custom_msgs:/opt/ros/humble /usr/bin/cmake --build /home/robotics/colcon_ws/build/first_project -- -j22 -l22
+[0.091s] [35m[1mConsolidate compiler generated dependencies of target odometer[0m
+[0.124s] [ 50%] [32mBuilding CXX object CMakeFiles/odometer.dir/src/odometer.cpp.o[0m
+[12.600s] [100%] [32m[1mLinking CXX executable odometer[0m
+[13.325s] [100%] Built target odometer
+[13.340s] Invoked command in '/home/robotics/colcon_ws/build/first_project' returned '0': CMAKE_PREFIX_PATH=/home/robotics/colcon_ws/install/bunker_msgs:/home/robotics/colcon_ws/install/first_project:/home/robotics/colcon_ws/install/custom_msgs:/opt/ros/humble /usr/bin/cmake --build /home/robotics/colcon_ws/build/first_project -- -j22 -l22
+[13.343s] Invoking command in '/home/robotics/colcon_ws/build/first_project': CMAKE_PREFIX_PATH=/home/robotics/colcon_ws/install/bunker_msgs:/home/robotics/colcon_ws/install/first_project:/home/robotics/colcon_ws/install/custom_msgs:/opt/ros/humble /usr/bin/cmake --install /home/robotics/colcon_ws/build/first_project
+[13.354s] -- Install configuration: ""
+[13.354s] -- Installing: /home/robotics/colcon_ws/install/first_project/lib/first_project/odometer
+[13.362s] -- Set runtime path of "/home/robotics/colcon_ws/install/first_project/lib/first_project/odometer" to ""
+[13.363s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/ament_index/resource_index/package_run_dependencies/first_project
+[13.363s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/ament_index/resource_index/parent_prefix_path/first_project
+[13.363s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/environment/ament_prefix_path.sh
+[13.363s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/environment/ament_prefix_path.dsv
+[13.363s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/environment/path.sh
+[13.363s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/environment/path.dsv
+[13.363s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/local_setup.bash
+[13.363s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/local_setup.sh
+[13.364s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/local_setup.zsh
+[13.364s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/local_setup.dsv
+[13.364s] -- Installing: /home/robotics/colcon_ws/install/first_project/share/first_project/package.dsv
+[13.364s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/ament_index/resource_index/packages/first_project
+[13.364s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/first_projectConfig.cmake
+[13.364s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/first_projectConfig-version.cmake
+[13.364s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/package.xml
+[13.367s] Invoked command in '/home/robotics/colcon_ws/build/first_project' returned '0': CMAKE_PREFIX_PATH=/home/robotics/colcon_ws/install/bunker_msgs:/home/robotics/colcon_ws/install/first_project:/home/robotics/colcon_ws/install/custom_msgs:/opt/ros/humble /usr/bin/cmake --install /home/robotics/colcon_ws/build/first_project
