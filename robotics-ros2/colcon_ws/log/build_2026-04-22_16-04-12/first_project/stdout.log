@@ -1,0 +1,38 @@
+[35m[1mConsolidate compiler generated dependencies of target first_project__rosidl_generator_c[0m
+[  2%] Built target first_project__cpp
+[  5%] Built target first_project__rs
+[ 13%] Built target first_project__rosidl_generator_c
+[ 13%] Built target ament_cmake_python_copy_first_project
+[35m[1mConsolidate compiler generated dependencies of target first_project__rosidl_typesupport_introspection_cpp[0m
+[35m[1mConsolidate compiler generated dependencies of target first_project__rosidl_typesupport_fastrtps_cpp[0m
+[35m[1mConsolidate compiler generated dependencies of target first_project__rosidl_typesupport_cpp[0m
+[35m[1mConsolidate compiler generated dependencies of target first_project__rosidl_typesupport_fastrtps_c[0m
+[35m[1mConsolidate compiler generated dependencies of target first_project__rosidl_typesupport_c[0m
+[35m[1mConsolidate compiler generated dependencies of target first_project__rosidl_typesupport_introspection_c[0m
+[ 22%] Built target first_project__rosidl_typesupport_fastrtps_cpp
+[ 33%] Built target first_project__rosidl_typesupport_cpp
+[ 38%] Built target first_project__rosidl_typesupport_introspection_cpp
+[ 47%] Built target first_project__rosidl_typesupport_c
+[ 55%] Built target first_project__rosidl_typesupport_fastrtps_c
+[ 63%] Built target first_project__rosidl_typesupport_introspection_c
+[35m[1mConsolidate compiler generated dependencies of target tf_error[0m
+[35m[1mConsolidate compiler generated dependencies of target odometer[0m
+[ 63%] Built target first_project
+[ 66%] [32mBuilding CXX object CMakeFiles/tf_error.dir/src/tf_error.cpp.o[0m
+[ 72%] Built target odometer
+[ 75%] Built target first_project__py
+[35m[1mConsolidate compiler generated dependencies of target first_project__rosidl_generator_py[0m
+[ 80%] Built target first_project__rosidl_generator_py
+[35m[1mConsolidate compiler generated dependencies of target first_project__rosidl_typesupport_fastrtps_c__pyext[0m
+[35m[1mConsolidate compiler generated dependencies of target first_project__rosidl_typesupport_c__pyext[0m
+[35m[1mConsolidate compiler generated dependencies of target first_project__rosidl_typesupport_introspection_c__pyext[0m
+[ 86%] Built target first_project__rosidl_typesupport_c__pyext
+[ 97%] Built target first_project__rosidl_typesupport_fastrtps_c__pyext
+[ 97%] Built target first_project__rosidl_typesupport_introspection_c__pyext
+running egg_info
+writing first_project.egg-info/PKG-INFO
+writing dependency_links to first_project.egg-info/dependency_links.txt
+writing top-level names to first_project.egg-info/top_level.txt
+reading manifest file 'first_project.egg-info/SOURCES.txt'
+writing manifest file 'first_project.egg-info/SOURCES.txt'
+[ 97%] Built target ament_cmake_python_build_first_project_egg

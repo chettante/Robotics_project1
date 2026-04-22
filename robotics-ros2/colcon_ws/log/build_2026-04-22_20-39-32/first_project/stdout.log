@@ -1,0 +1,158 @@
+[  2%] Built target first_project__rs
+[ 11%] Built target first_project__rosidl_generator_c
+[ 13%] Built target first_project__cpp
+[ 13%] Built target ament_cmake_python_copy_first_project
+[ 22%] Built target first_project__rosidl_typesupport_fastrtps_c
+[ 30%] Built target first_project__rosidl_typesupport_c
+[ 38%] Built target first_project__rosidl_typesupport_cpp
+[ 47%] Built target first_project__rosidl_typesupport_introspection_c
+[ 55%] Built target first_project__rosidl_typesupport_introspection_cpp
+[ 63%] Built target first_project__rosidl_typesupport_fastrtps_cpp
+[ 69%] Built target tf_error
+[ 75%] Built target odometer
+[ 75%] Built target first_project
+[ 77%] Built target first_project__py
+[ 83%] Built target first_project__rosidl_generator_py
+[ 88%] Built target first_project__rosidl_typesupport_introspection_c__pyext
+[100%] Built target first_project__rosidl_typesupport_fastrtps_c__pyext
+[100%] Built target first_project__rosidl_typesupport_c__pyext
+running egg_info
+writing first_project.egg-info/PKG-INFO
+writing dependency_links to first_project.egg-info/dependency_links.txt
+writing top-level names to first_project.egg-info/top_level.txt
+reading manifest file 'first_project.egg-info/SOURCES.txt'
+writing manifest file 'first_project.egg-info/SOURCES.txt'
+[100%] Built target ament_cmake_python_build_first_project_egg
+-- Install configuration: ""
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/ament_index/resource_index/rosidl_interfaces/first_project
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg/rosidl_generator_c__visibility_control.h
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg/tf_error_msg.h
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg/detail
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg/detail/tf_error_msg__struct.h
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg/detail/tf_error_msg__type_support.h
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg/detail/tf_error_msg__functions.h
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg/detail/tf_error_msg__functions.c
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/environment/library_path.sh
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/environment/library_path.dsv
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/lib/libfirst_project__rosidl_generator_c.so
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg/detail
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg/detail/tf_error_msg__rosidl_typesupport_fastrtps_c.h
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/lib/libfirst_project__rosidl_typesupport_fastrtps_c.so
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg/tf_error_msg.hpp
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg/rosidl_generator_cpp__visibility_control.hpp
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg/detail
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg/detail/tf_error_msg__builder.hpp
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg/detail/tf_error_msg__struct.hpp
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg/detail/tf_error_msg__type_support.hpp
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg/detail/tf_error_msg__traits.hpp
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg/detail
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg/detail/tf_error_msg__rosidl_typesupport_fastrtps_cpp.hpp
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg/detail/dds_fastrtps
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/lib/libfirst_project__rosidl_typesupport_fastrtps_cpp.so
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg/rosidl_typesupport_introspection_c__visibility_control.h
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg/detail
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg/detail/tf_error_msg__type_support.c
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg/detail/tf_error_msg__rosidl_typesupport_introspection_c.h
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/lib/libfirst_project__rosidl_typesupport_introspection_c.so
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/lib/libfirst_project__rosidl_typesupport_c.so
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg/detail
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg/detail/tf_error_msg__type_support.cpp
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg/detail/tf_error_msg__rosidl_typesupport_introspection_cpp.hpp
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/lib/libfirst_project__rosidl_typesupport_introspection_cpp.so
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/lib/libfirst_project__rosidl_typesupport_cpp.so
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/environment/pythonpath.sh
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/environment/pythonpath.dsv
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/local/lib/python3.10/dist-packages/first_project-0.0.0-py3.10.egg-info
+-- Installing: /home/robotics/colcon_ws/install/first_project/local/lib/python3.10/dist-packages/first_project-0.0.0-py3.10.egg-info/SOURCES.txt
+-- Installing: /home/robotics/colcon_ws/install/first_project/local/lib/python3.10/dist-packages/first_project-0.0.0-py3.10.egg-info/top_level.txt
+-- Installing: /home/robotics/colcon_ws/install/first_project/local/lib/python3.10/dist-packages/first_project-0.0.0-py3.10.egg-info/PKG-INFO
+-- Installing: /home/robotics/colcon_ws/install/first_project/local/lib/python3.10/dist-packages/first_project-0.0.0-py3.10.egg-info/dependency_links.txt
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/local/lib/python3.10/dist-packages/first_project
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/local/lib/python3.10/dist-packages/first_project/libfirst_project__rosidl_generator_py.so
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/local/lib/python3.10/dist-packages/first_project/first_project_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/local/lib/python3.10/dist-packages/first_project/_first_project_s.ep.rosidl_typesupport_introspection_c.c
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/local/lib/python3.10/dist-packages/first_project/_first_project_s.ep.rosidl_typesupport_fastrtps_c.c
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/local/lib/python3.10/dist-packages/first_project/first_project_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/local/lib/python3.10/dist-packages/first_project/__init__.py
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/local/lib/python3.10/dist-packages/first_project/msg
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/local/lib/python3.10/dist-packages/first_project/msg/_tf_error_msg_s.c
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/local/lib/python3.10/dist-packages/first_project/msg/_tf_error_msg.py
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/local/lib/python3.10/dist-packages/first_project/msg/__init__.py
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/local/lib/python3.10/dist-packages/first_project/first_project_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/local/lib/python3.10/dist-packages/first_project/_first_project_s.ep.rosidl_typesupport_c.c
+Listing '/home/robotics/colcon_ws/install/first_project/local/lib/python3.10/dist-packages/first_project'...
+Listing '/home/robotics/colcon_ws/install/first_project/local/lib/python3.10/dist-packages/first_project/msg'...
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/local/lib/python3.10/dist-packages/first_project/first_project_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/local/lib/python3.10/dist-packages/first_project/first_project_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/local/lib/python3.10/dist-packages/first_project/first_project_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/lib/libfirst_project__rosidl_generator_py.so
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/ament_index/resource_index/rust_packages/first_project
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/rust
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/rust/build.rs
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/rust/src
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/rust/src/lib.rs
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/rust/src/msg.rs
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/rust/src/msg
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/rust/src/msg/rmw.rs
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/rust/Cargo.toml
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/msg/TfErrorMsg.idl
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/msg/TfErrorMsg.msg
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/lib/first_project/odometer
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/lib/first_project/tf_error
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/launch
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/launch/first_project.launch.py
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/rviz
+-- Installing: /home/robotics/colcon_ws/install/first_project/share/first_project/rviz/first_project.rviz
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/ament_index/resource_index/package_run_dependencies/first_project
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/ament_index/resource_index/parent_prefix_path/first_project
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/environment/ament_prefix_path.sh
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/environment/path.sh
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/environment/path.dsv
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/local_setup.bash
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/local_setup.sh
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/local_setup.zsh
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/local_setup.dsv
+-- Installing: /home/robotics/colcon_ws/install/first_project/share/first_project/package.dsv
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/ament_index/resource_index/packages/first_project
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/export_first_project__rosidl_generator_cExport.cmake
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/export_first_project__rosidl_generator_cExport-noconfig.cmake
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/export_first_project__rosidl_typesupport_fastrtps_cExport.cmake
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/export_first_project__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/export_first_project__rosidl_generator_cppExport.cmake
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/export_first_project__rosidl_typesupport_fastrtps_cppExport.cmake
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/export_first_project__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/first_project__rosidl_typesupport_introspection_cExport.cmake
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/first_project__rosidl_typesupport_introspection_cExport-noconfig.cmake
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/first_project__rosidl_typesupport_cExport.cmake
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/first_project__rosidl_typesupport_cExport-noconfig.cmake
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/first_project__rosidl_typesupport_introspection_cppExport.cmake
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/first_project__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/first_project__rosidl_typesupport_cppExport.cmake
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/first_project__rosidl_typesupport_cppExport-noconfig.cmake
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/export_first_project__rosidl_generator_pyExport.cmake
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/export_first_project__rosidl_generator_pyExport-noconfig.cmake
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/rosidl_cmake-extras.cmake
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/ament_cmake_export_libraries-extras.cmake
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/ament_cmake_export_targets-extras.cmake
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/first_projectConfig.cmake
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/first_projectConfig-version.cmake
+-- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/package.xml

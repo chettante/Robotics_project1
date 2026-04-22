@@ -1,0 +1,169 @@
+[0.015s] Invoking command in '/home/robotics/colcon_ws/build/first_project': CMAKE_PREFIX_PATH=/home/robotics/colcon_ws/install/bunker_msgs:/home/robotics/colcon_ws/install/first_project:/home/robotics/colcon_ws/install/custom_msgs:/opt/ros/humble /usr/bin/cmake --build /home/robotics/colcon_ws/build/first_project -- -j22 -l22
+[0.052s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.196s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[0.227s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.229s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.235s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.245s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.257s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.290s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.291s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.446s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.498s] -- Found nav_msgs: 4.9.1 (/opt/ros/humble/share/nav_msgs/cmake)
+[0.527s] -- Found bunker_msgs: 0.1.0 (/home/robotics/colcon_ws/install/bunker_msgs/share/bunker_msgs/cmake)
+[0.541s] -- Found tf2_ros: 0.25.20 (/opt/ros/humble/share/tf2_ros/cmake)
+[0.625s] -- Found std_srvs: 4.9.1 (/opt/ros/humble/share/std_srvs/cmake)
+[0.633s] -- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.920s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[1.348s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.521s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.552s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[1.578s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.579s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[1.579s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[1.692s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.703s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.704s] -- Configured cppcheck include dirs: 
+[1.704s] -- Configured cppcheck exclude dirs and/or files: 
+[1.705s] -- Added test 'lint_cmake' to check CMake code style
+[1.705s] -- Added test 'uncrustify' to check C / C++ code style
+[1.706s] -- Configured uncrustify additional arguments: 
+[1.706s] -- Added test 'xmllint' to check XML markup files
+[1.708s] -- Configuring done
+[1.764s] -- Generating done
+[1.782s] -- Build files have been written to: /home/robotics/colcon_ws/build/first_project
+[1.830s] [  2%] Built target first_project__rs
+[1.830s] [  5%] Built target first_project__cpp
+[1.831s] [  8%] [32mBuilding C object CMakeFiles/first_project__rosidl_generator_c.dir/rosidl_generator_c/first_project/msg/detail/tf_error_msg__functions.c.o[0m
+[1.840s] [  8%] Built target ament_cmake_python_copy_first_project
+[1.854s] [ 11%] [32mBuilding CXX object CMakeFiles/first_project__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/first_project/msg/detail/tf_error_msg__type_support.cpp.o[0m
+[1.854s] [ 13%] [32mBuilding CXX object CMakeFiles/first_project__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/first_project/msg/detail/dds_fastrtps/tf_error_msg__type_support.cpp.o[0m
+[1.854s] [ 16%] [32mBuilding CXX object CMakeFiles/first_project__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/first_project/msg/tf_error_msg__type_support.cpp.o[0m
+[1.908s] [ 19%] [32m[1mLinking C shared library libfirst_project__rosidl_generator_c.so[0m
+[1.965s] [ 22%] Built target first_project__rosidl_generator_c
+[1.981s] [ 30%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[1.981s] [ 30%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[1.981s] [ 30%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[2.094s] running egg_info
+[2.094s] writing first_project.egg-info/PKG-INFO
+[2.094s] writing dependency_links to first_project.egg-info/dependency_links.txt
+[2.094s] writing top-level names to first_project.egg-info/top_level.txt
+[2.097s] reading manifest file 'first_project.egg-info/SOURCES.txt'
+[2.097s] writing manifest file 'first_project.egg-info/SOURCES.txt'
+[2.117s] [ 33%] [32m[1mLinking CXX shared library libfirst_project__rosidl_typesupport_cpp.so[0m
+[2.130s] [ 33%] Built target ament_cmake_python_build_first_project_egg
+[2.173s] [ 36%] Built target first_project__rosidl_typesupport_cpp
+[2.188s] [35m[1mConsolidate compiler generated dependencies of target odometer[0m
+[2.196s] [ 38%] [32mBuilding CXX object CMakeFiles/tf_error.dir/src/tf_error.cpp.o[0m
+[2.209s] [ 41%] [32mBuilding CXX object CMakeFiles/odometer.dir/src/odometer.cpp.o[0m
+[2.217s] [ 44%] [32m[1mLinking CXX shared library libfirst_project__rosidl_typesupport_introspection_cpp.so[0m
+[2.223s] [ 47%] [32mBuilding CXX object CMakeFiles/first_project__rosidl_typesupport_c.dir/rosidl_typesupport_c/first_project/msg/tf_error_msg__type_support.cpp.o[0m
+[2.242s] [ 50%] [32mBuilding CXX object CMakeFiles/first_project__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/first_project/msg/detail/tf_error_msg__type_support_c.cpp.o[0m
+[2.254s] [ 52%] [32m[1mLinking CXX shared library libfirst_project__rosidl_typesupport_c.so[0m
+[2.254s] [ 55%] [32m[1mLinking CXX shared library libfirst_project__rosidl_typesupport_fastrtps_cpp.so[0m
+[2.304s] [ 58%] [32mBuilding C object CMakeFiles/first_project__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/first_project/msg/detail/tf_error_msg__type_support.c.o[0m
+[2.313s] [ 58%] Built target first_project__rosidl_typesupport_c
+[2.315s] [ 61%] Built target first_project__rosidl_typesupport_introspection_cpp
+[2.339s] [ 63%] Built target first_project__rosidl_typesupport_fastrtps_cpp
+[2.349s] [ 66%] [32m[1mLinking C shared library libfirst_project__rosidl_typesupport_introspection_c.so[0m
+[2.391s] [ 66%] Built target first_project__rosidl_typesupport_introspection_c
+[2.564s] [ 69%] [32m[1mLinking CXX shared library libfirst_project__rosidl_typesupport_fastrtps_c.so[0m
+[2.654s] [ 69%] Built target first_project__rosidl_typesupport_fastrtps_c
+[2.687s] [ 69%] Built target first_project
+[2.718s] [ 72%] [34m[1mGenerating Python code for ROS interfaces[0m
+[3.031s] [ 72%] Built target first_project__py
+[3.061s] [ 75%] [32mBuilding C object CMakeFiles/first_project__rosidl_generator_py.dir/rosidl_generator_py/first_project/msg/_tf_error_msg_s.c.o[0m
+[3.198s] [ 77%] [32m[1mLinking C shared library rosidl_generator_py/first_project/libfirst_project__rosidl_generator_py.so[0m
+[3.255s] [ 77%] Built target first_project__rosidl_generator_py
+[3.285s] [ 80%] [32mBuilding C object CMakeFiles/first_project__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/first_project/_first_project_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[3.286s] [ 86%] [32mBuilding C object CMakeFiles/first_project__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/first_project/_first_project_s.ep.rosidl_typesupport_c.c.o[0m
+[3.286s] [ 86%] [32mBuilding C object CMakeFiles/first_project__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/first_project/_first_project_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[3.391s] [ 88%] [32m[1mLinking C shared library rosidl_generator_py/first_project/first_project_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[3.392s] [ 91%] [32m[1mLinking C shared library rosidl_generator_py/first_project/first_project_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[3.397s] [ 94%] [32m[1mLinking C shared library rosidl_generator_py/first_project/first_project_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[3.434s] [ 94%] Built target first_project__rosidl_typesupport_c__pyext
+[3.439s] [ 94%] Built target first_project__rosidl_typesupport_introspection_c__pyext
+[3.443s] [ 94%] Built target first_project__rosidl_typesupport_fastrtps_c__pyext
+[4.497s] [01m[K/home/robotics/colcon_ws/src/first_project/src/tf_error.cpp:34:7:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+[4.497s]    34 | float [01;31m[Kprec[m[K.x = 0.0;
+[4.497s]       |       [01;31m[K^~~~[m[K
+[4.497s]       |           [32m[K;[m[K
+[4.497s] [01m[K/home/robotics/colcon_ws/src/first_project/src/tf_error.cpp:34:11:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[K.[m[K’ token
+[4.497s]    34 | float prec[01;31m[K.[m[Kx = 0.0;
+[4.497s]       |           [01;31m[K^[m[K
+[4.497s] [01m[K/home/robotics/colcon_ws/src/first_project/src/tf_error.cpp:35:7:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+[4.497s]    35 | float [01;31m[Kprec[m[K.y = 0.0;
+[4.497s]       |       [01;31m[K^~~~[m[K
+[4.497s]       |           [32m[K;[m[K
+[4.497s] [01m[K/home/robotics/colcon_ws/src/first_project/src/tf_error.cpp:35:7:[m[K [01;31m[Kerror: [m[Kredeclaration of ‘[01m[Kfloat TfError::prec[m[K’
+[4.497s] [01m[K/home/robotics/colcon_ws/src/first_project/src/tf_error.cpp:34:7:[m[K [01;36m[Knote: [m[Kprevious declaration ‘[01m[Kfloat TfError::prec[m[K’
+[4.497s]    34 | float [01;36m[Kprec[m[K.x = 0.0;
+[4.497s]       |       [01;36m[K^~~~[m[K
+[4.497s] [01m[K/home/robotics/colcon_ws/src/first_project/src/tf_error.cpp:35:11:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[K.[m[K’ token
+[4.497s]    35 | float prec[01;31m[K.[m[Ky = 0.0;
+[4.498s]       |           [01;31m[K^[m[K
+[4.520s] [01m[K/home/robotics/colcon_ws/src/first_project/src/tf_error.cpp:[m[K In constructor ‘[01m[KTfError::TfError()[m[K’:
+[4.520s] [01m[K/home/robotics/colcon_ws/src/first_project/src/tf_error.cpp:25:5:[m[K [01;31m[Kerror: [m[K‘[01m[Ktf_publisher_[m[K’ was not declared in this scope; did you mean ‘[01m[Krmw_publisher_t[m[K’?
+[4.520s]    25 |     [01;31m[Ktf_publisher_[m[K = this->create_publisher<tf_error_msgs::msg::TfErrorMsg>("tf_error", 10);
+[4.520s]       |     [01;31m[K^~~~~~~~~~~~~[m[K
+[4.520s]       |     [32m[Krmw_publisher_t[m[K
+[4.528s] [01m[K/home/robotics/colcon_ws/src/first_project/src/tf_error.cpp:25:44:[m[K [01;31m[Kerror: [m[K‘[01m[Ktf_error_msgs[m[K’ was not declared in this scope
+[4.528s]    25 |     tf_publisher_ = this->create_publisher<[01;31m[Ktf_error_msgs[m[K::msg::TfErrorMsg>("tf_error", 10);
+[4.529s]       |                                            [01;31m[K^~~~~~~~~~~~~[m[K
+[4.529s] [01m[K/home/robotics/colcon_ws/src/first_project/src/tf_error.cpp:25:27:[m[K [01;31m[Kerror: [m[Kparse error in template argument list
+[4.529s]    25 |     tf_publisher_ = this->[01;31m[Kcreate_publisher<tf_error_msgs::msg::TfErrorMsg>[m[K("tf_error", 10);
+[4.529s]       |                           [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[4.529s] [01m[K/home/robotics/colcon_ws/src/first_project/src/tf_error.cpp:25:75:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KTfError::create_publisher<<expression error> >(const char [9], int)[m[K’
+[4.529s]    25 |     tf_publisher_ = [01;31m[Kthis->create_publisher<tf_error_msgs::msg::TfErrorMsg>("tf_error", 10)[m[K;
+[4.529s]       |                     [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~[m[K
+[4.529s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+[4.529s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+[4.529s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[4.529s]                  from [01m[K/home/robotics/colcon_ws/src/first_project/src/tf_error.cpp:6[m[K:
+[4.530s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:195:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class MessageT, class AllocatorT, class PublisherT> std::shared_ptr<PublisherT> rclcpp::Node::create_publisher(const string&, const rclcpp::QoS&, const rclcpp::PublisherOptionsWithAllocator<AllocatorT>&)[m[K’
+[4.530s]   195 |   [01;36m[Kcreate_publisher[m[K(
+[4.530s]       |   [01;36m[K^~~~~~~~~~~~~~~~[m[K
+[4.530s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:195:3:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[4.530s] [01m[K/home/robotics/colcon_ws/src/first_project/src/tf_error.cpp:25:75:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[4.530s]    25 |     tf_publisher_ = [01;31m[Kthis->create_publisher<tf_error_msgs::msg::TfErrorMsg>("tf_error", 10)[m[K;
+[4.530s]       |                     [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~[m[K
+[4.545s] [01m[K/home/robotics/colcon_ws/src/first_project/src/tf_error.cpp:[m[K In member function ‘[01m[Kvoid TfError::on_timer()[m[K’:
+[4.546s] [01m[K/home/robotics/colcon_ws/src/first_project/src/tf_error.cpp:66:106:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[Kx[m[K’ in ‘[01m[K((TfError*)this)->TfError::prec[m[K’, which is of non-class type ‘[01m[Kfloat[m[K’
+[4.546s]    66 |     float travelled_distance = travelled_distance + std::sqrt((base_link2.transform.translation.x - prec.[01;31m[Kx[m[K) *(base_link2.transform.translation.x - prec.x) +(base_link2.transform.translation.y - prec.y) *(base_link2.transform.translation.y - prec.y));
+[4.546s]       |                                                                                                          [01;31m[K^[m[K
+[4.546s] [01m[K/home/robotics/colcon_ws/src/first_project/src/tf_error.cpp:66:153:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[Kx[m[K’ in ‘[01m[K((TfError*)this)->TfError::prec[m[K’, which is of non-class type ‘[01m[Kfloat[m[K’
+[4.546s]    66 |     float travelled_distance = travelled_distance + std::sqrt((base_link2.transform.translation.x - prec.x) *(base_link2.transform.translation.x - prec.[01;31m[Kx[m[K) +(base_link2.transform.translation.y - prec.y) *(base_link2.transform.translation.y - prec.y));
+[4.546s]       |                                                                                                                                                         [01;31m[K^[m[K
+[4.546s] [01m[K/home/robotics/colcon_ws/src/first_project/src/tf_error.cpp:66:200:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[Ky[m[K’ in ‘[01m[K((TfError*)this)->TfError::prec[m[K’, which is of non-class type ‘[01m[Kfloat[m[K’
+[4.547s]    66 |     float travelled_distance = travelled_distance + std::sqrt((base_link2.transform.translation.x - prec.x) *(base_link2.transform.translation.x - prec.x) +(base_link2.transform.translation.y - prec.[01;31m[Ky[m[K) *(base_link2.transform.translation.y - prec.y));
+[4.547s]       |                                                                                                                                                                                                        [01;31m[K^[m[K
+[4.547s] [01m[K/home/robotics/colcon_ws/src/first_project/src/tf_error.cpp:66:247:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[Ky[m[K’ in ‘[01m[K((TfError*)this)->TfError::prec[m[K’, which is of non-class type ‘[01m[Kfloat[m[K’
+[4.547s]    66 |     float travelled_distance = travelled_distance + std::sqrt((base_link2.transform.translation.x - prec.x) *(base_link2.transform.translation.x - prec.x) +(base_link2.transform.translation.y - prec.y) *(base_link2.transform.translation.y - prec.[01;31m[Ky[m[K));
+[4.547s]       |                                                                                                                                                                                                                                                       [01;31m[K^[m[K
+[4.547s] [01m[K/home/robotics/colcon_ws/src/first_project/src/tf_error.cpp:67:10:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[Kx[m[K’ in ‘[01m[K((TfError*)this)->TfError::prec[m[K’, which is of non-class type ‘[01m[Kfloat[m[K’
+[4.547s]    67 |     prec.[01;31m[Kx[m[K = base_link2.transform.translation.x;
+[4.547s]       |          [01;31m[K^[m[K
+[4.547s] [01m[K/home/robotics/colcon_ws/src/first_project/src/tf_error.cpp:68:10:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[Ky[m[K’ in ‘[01m[K((TfError*)this)->TfError::prec[m[K’, which is of non-class type ‘[01m[Kfloat[m[K’
+[4.547s]    68 |     prec.[01;31m[Ky[m[K = base_link2.transform.translation.y;
+[4.547s]       |          [01;31m[K^[m[K
+[4.547s] [01m[K/home/robotics/colcon_ws/src/first_project/src/tf_error.cpp:70:5:[m[K [01;31m[Kerror: [m[K‘[01m[Ktf_error_msgs[m[K’ has not been declared
+[4.548s]    70 |     [01;31m[Ktf_error_msgs[m[K::msg::TfErrorMsg error_msg;
+[4.548s]       |     [01;31m[K^~~~~~~~~~~~~[m[K
+[4.555s] [01m[K/home/robotics/colcon_ws/src/first_project/src/tf_error.cpp:72:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kerror_msg[m[K’ was not declared in this scope; did you mean ‘[01m[Kerror_t[m[K’?
+[4.555s]    72 |     [01;31m[Kerror_msg[m[K.header.stamp = this->get_clock()->now();
+[4.555s]       |     [01;31m[K^~~~~~~~~[m[K
+[4.556s]       |     [32m[Kerror_t[m[K
+[4.563s] [01m[K/home/robotics/colcon_ws/src/first_project/src/tf_error.cpp:77:5:[m[K [01;31m[Kerror: [m[K‘[01m[Ktf_publisher_[m[K’ was not declared in this scope; did you mean ‘[01m[Krmw_publisher_t[m[K’?
+[4.563s]    77 |     [01;31m[Ktf_publisher_[m[K->publish(error_msg);
+[4.563s]       |     [01;31m[K^~~~~~~~~~~~~[m[K
+[4.563s]       |     [32m[Krmw_publisher_t[m[K
+[4.564s] [01m[K/home/robotics/colcon_ws/src/first_project/src/tf_error.cpp:64:9:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Ktime_from_start[m[K’ [[01;35m[K-Wunused-variable[m[K]
+[4.564s]    64 |     int [01;35m[Ktime_from_start[m[K = base_link.header.stamp.sec;
+[4.564s]       |         [01;35m[K^~~~~~~~~~~~~~~[m[K
+[5.070s] gmake[2]: *** [CMakeFiles/tf_error.dir/build.make:76: CMakeFiles/tf_error.dir/src/tf_error.cpp.o] Error 1
+[5.071s] gmake[1]: *** [CMakeFiles/Makefile2:641: CMakeFiles/tf_error.dir/all] Error 2
+[5.071s] gmake[1]: *** Waiting for unfinished jobs....
+[12.817s] [ 97%] [32m[1mLinking CXX executable odometer[0m
+[13.472s] [ 97%] Built target odometer
+[13.474s] gmake: *** [Makefile:146: all] Error 2
+[13.477s] Invoked command in '/home/robotics/colcon_ws/build/first_project' returned '2': CMAKE_PREFIX_PATH=/home/robotics/colcon_ws/install/bunker_msgs:/home/robotics/colcon_ws/install/first_project:/home/robotics/colcon_ws/install/custom_msgs:/opt/ros/humble /usr/bin/cmake --build /home/robotics/colcon_ws/build/first_project -- -j22 -l22

@@ -41,7 +41,7 @@ public:
     tf_broadcaster_ = std::make_unique<tf2_ros::TransformBroadcaster>(*this);
     
     reset_srv_ = this->create_service<std_srvs::srv::Empty>(
-    "/reset_odometry",
+    "reset",
     [this](const std::shared_ptr<std_srvs::srv::Empty::Request>,
            std::shared_ptr<std_srvs::srv::Empty::Response>) {
         x_   = 0.0;
@@ -64,6 +64,7 @@ private:
     if (!odom_initialized_) return;  // aspetta posizione iniziale dalla bag
     
     const auto now = this->now();
+    
     if (!initialized_) {
     last_update_time_ = now;
     initialized_ = true;
@@ -93,18 +94,18 @@ private:
     const double k1_x = v * std::cos(yaw_);
     const double k1_y = v * std::sin(yaw_);
 
-    // k2 e k3 — metà intervallo (coincidono)
+    // k2 — metà intervallo
     const double k2_x = v * std::cos(yaw_mid);
     const double k2_y = v * std::sin(yaw_mid);
 
-    // k4 — fine
-    const double k4_x = v * std::cos(yaw_end);
-    const double k4_y = v * std::sin(yaw_end);
+    // k3 — fine
+    const double k3_x = v * std::cos(yaw_end);
+    const double k3_y = v * std::sin(yaw_end);
 
     // Aggiornamento RK4
     yaw_ += w * dt;
-    x_   += (dt / 6.0) * (k1_x + 4.0*k2_x + k4_x);
-    y_   += (dt / 6.0) * (k1_y + 4.0*k2_y + k4_y);
+    x_   += (dt / 6.0) * (k1_x + 4.0*k2_x + k3_x);
+    y_   += (dt / 6.0) * (k1_y + 4.0*k2_y + k3_y);
   }
 
     nav_msgs::msg::Odometry odom_msg;
@@ -112,7 +113,7 @@ private:
     // Fill Odometry header and frames.
     odom_msg.header.stamp = now;
     odom_msg.header.frame_id = "odom";
-    odom_msg.child_frame_id = "odom-base_link2";
+    odom_msg.child_frame_id = "base_link2";
 
     // Fill pose.
     odom_msg.pose.pose.position.x = x_;
@@ -138,7 +139,7 @@ private:
     geometry_msgs::msg::TransformStamped t;
     t.header.stamp    = now;
     t.header.frame_id = "odom";
-    t.child_frame_id  = "odom-base_link2";
+    t.child_frame_id  = "base_link2";
 
     t.transform.translation.x = x_;
     t.transform.translation.y = y_;

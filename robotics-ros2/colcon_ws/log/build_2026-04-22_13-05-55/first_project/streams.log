@@ -1,0 +1,11 @@
+[0.017s] Invoking command in '/home/robotics/colcon_ws/build/first_project': CMAKE_PREFIX_PATH=/home/robotics/colcon_ws/install/bunker_msgs:/home/robotics/colcon_ws/install/first_project:/home/robotics/colcon_ws/install/custom_msgs:/opt/ros/humble /usr/bin/cmake --build /home/robotics/colcon_ws/build/first_project -- -j22 -l22
+[0.108s] [ 50%] [32mBuilding CXX object CMakeFiles/odometer.dir/src/odometer.cpp.o[0m
+[2.756s] [01m[K/home/robotics/colcon_ws/src/first_project/src/odometer.cpp:[m[K In constructor ‘[01m[KOdometer::Odometer()[m[K’:
+[2.756s] [01m[K/home/robotics/colcon_ws/src/first_project/src/odometer.cpp:20:122:[m[K [01;31m[Kerror: [m[K‘[01m[Ktopic_callback[m[K’ is not a member of ‘[01m[KOdometer[m[K’
+[2.756s]    20 | gs::msg::BunkerStatus>("/bunker_status", 10, std::bind(&Odometer::[01;31m[Ktopic_callback[m[K, this, _1));
+[2.756s]       |                                                                   [01;31m[K^~~~~~~~~~~~~~[m[K
+[2.756s] 
+[5.498s] gmake[2]: *** [CMakeFiles/odometer.dir/build.make:76: CMakeFiles/odometer.dir/src/odometer.cpp.o] Error 1
+[5.498s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/odometer.dir/all] Error 2
+[5.499s] gmake: *** [Makefile:146: all] Error 2
+[5.505s] Invoked command in '/home/robotics/colcon_ws/build/first_project' returned '2': CMAKE_PREFIX_PATH=/home/robotics/colcon_ws/install/bunker_msgs:/home/robotics/colcon_ws/install/first_project:/home/robotics/colcon_ws/install/custom_msgs:/opt/ros/humble /usr/bin/cmake --build /home/robotics/colcon_ws/build/first_project -- -j22 -l22

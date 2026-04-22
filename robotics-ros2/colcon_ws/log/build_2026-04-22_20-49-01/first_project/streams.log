@@ -1,0 +1,165 @@
+[0.016s] Invoking command in '/home/robotics/colcon_ws/build/first_project': CMAKE_PREFIX_PATH=/home/robotics/colcon_ws/install/bunker_msgs:/home/robotics/colcon_ws/install/first_project:/home/robotics/colcon_ws/install/custom_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/robotics/colcon_ws/install/bunker_msgs/lib:/home/robotics/colcon_ws/install/first_project/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/robotics/colcon_ws/build/first_project -- -j22 -l22
+[0.088s] [  2%] Built target first_project__cpp
+[0.089s] [  5%] Built target first_project__rs
+[0.090s] [ 13%] Built target first_project__rosidl_generator_c
+[0.103s] [ 13%] Built target ament_cmake_python_copy_first_project
+[0.114s] [ 30%] Built target first_project__rosidl_typesupport_c
+[0.115s] [ 30%] Built target first_project__rosidl_typesupport_introspection_cpp
+[0.117s] [ 38%] Built target first_project__rosidl_typesupport_cpp
+[0.117s] [ 47%] Built target first_project__rosidl_typesupport_introspection_c
+[0.118s] [ 55%] Built target first_project__rosidl_typesupport_fastrtps_c
+[0.119s] [ 63%] Built target first_project__rosidl_typesupport_fastrtps_cpp
+[0.142s] [ 63%] Built target first_project
+[0.150s] [ 66%] [32mBuilding CXX object CMakeFiles/tf_error.dir/src/tf_error.cpp.o[0m
+[0.152s] [ 72%] Built target odometer
+[0.170s] [ 75%] Built target first_project__py
+[0.204s] [ 80%] Built target first_project__rosidl_generator_py
+[0.233s] [ 86%] Built target first_project__rosidl_typesupport_c__pyext
+[0.234s] [ 97%] Built target first_project__rosidl_typesupport_fastrtps_c__pyext
+[0.234s] [ 97%] Built target first_project__rosidl_typesupport_introspection_c__pyext
+[0.354s] running egg_info
+[0.355s] writing first_project.egg-info/PKG-INFO
+[0.355s] writing dependency_links to first_project.egg-info/dependency_links.txt
+[0.355s] writing top-level names to first_project.egg-info/top_level.txt
+[0.357s] reading manifest file 'first_project.egg-info/SOURCES.txt'
+[0.358s] writing manifest file 'first_project.egg-info/SOURCES.txt'
+[0.394s] [ 97%] Built target ament_cmake_python_build_first_project_egg
+[4.315s] [100%] [32m[1mLinking CXX executable tf_error[0m
+[4.546s] [100%] Built target tf_error
+[4.562s] Invoked command in '/home/robotics/colcon_ws/build/first_project' returned '0': CMAKE_PREFIX_PATH=/home/robotics/colcon_ws/install/bunker_msgs:/home/robotics/colcon_ws/install/first_project:/home/robotics/colcon_ws/install/custom_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/robotics/colcon_ws/install/bunker_msgs/lib:/home/robotics/colcon_ws/install/first_project/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/robotics/colcon_ws/build/first_project -- -j22 -l22
+[4.565s] Invoking command in '/home/robotics/colcon_ws/build/first_project': CMAKE_PREFIX_PATH=/home/robotics/colcon_ws/install/bunker_msgs:/home/robotics/colcon_ws/install/first_project:/home/robotics/colcon_ws/install/custom_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/robotics/colcon_ws/install/bunker_msgs/lib:/home/robotics/colcon_ws/install/first_project/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/robotics/colcon_ws/build/first_project
+[4.577s] -- Install configuration: ""
+[4.577s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/ament_index/resource_index/rosidl_interfaces/first_project
+[4.578s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project
+[4.578s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg
+[4.578s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg/rosidl_generator_c__visibility_control.h
+[4.578s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg/tf_error_msg.h
+[4.578s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg/detail
+[4.578s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg/detail/tf_error_msg__struct.h
+[4.578s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg/detail/tf_error_msg__type_support.h
+[4.578s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg/detail/tf_error_msg__functions.h
+[4.579s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg/detail/tf_error_msg__functions.c
+[4.579s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/environment/library_path.sh
+[4.579s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/environment/library_path.dsv
+[4.579s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/lib/libfirst_project__rosidl_generator_c.so
+[4.579s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project
+[4.579s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg
+[4.579s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[4.579s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg/detail
+[4.579s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg/detail/tf_error_msg__rosidl_typesupport_fastrtps_c.h
+[4.580s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/lib/libfirst_project__rosidl_typesupport_fastrtps_c.so
+[4.580s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project
+[4.580s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg
+[4.580s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg/tf_error_msg.hpp
+[4.580s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg/rosidl_generator_cpp__visibility_control.hpp
+[4.580s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg/detail
+[4.580s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg/detail/tf_error_msg__builder.hpp
+[4.580s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg/detail/tf_error_msg__struct.hpp
+[4.580s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg/detail/tf_error_msg__type_support.hpp
+[4.581s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg/detail/tf_error_msg__traits.hpp
+[4.581s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project
+[4.581s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg
+[4.581s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[4.581s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg/detail
+[4.581s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg/detail/tf_error_msg__rosidl_typesupport_fastrtps_cpp.hpp
+[4.581s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg/detail/dds_fastrtps
+[4.581s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/lib/libfirst_project__rosidl_typesupport_fastrtps_cpp.so
+[4.582s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project
+[4.582s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg
+[4.582s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[4.582s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg/detail
+[4.582s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg/detail/tf_error_msg__type_support.c
+[4.582s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg/detail/tf_error_msg__rosidl_typesupport_introspection_c.h
+[4.582s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/lib/libfirst_project__rosidl_typesupport_introspection_c.so
+[4.582s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/lib/libfirst_project__rosidl_typesupport_c.so
+[4.583s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project
+[4.583s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg
+[4.583s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg/detail
+[4.583s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg/detail/tf_error_msg__type_support.cpp
+[4.583s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/include/first_project/first_project/msg/detail/tf_error_msg__rosidl_typesupport_introspection_cpp.hpp
+[4.583s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/lib/libfirst_project__rosidl_typesupport_introspection_cpp.so
+[4.583s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/lib/libfirst_project__rosidl_typesupport_cpp.so
+[4.583s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/environment/pythonpath.sh
+[4.583s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/environment/pythonpath.dsv
+[4.583s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/local/lib/python3.10/dist-packages/first_project-0.0.0-py3.10.egg-info
+[4.583s] -- Installing: /home/robotics/colcon_ws/install/first_project/local/lib/python3.10/dist-packages/first_project-0.0.0-py3.10.egg-info/SOURCES.txt
+[4.583s] -- Installing: /home/robotics/colcon_ws/install/first_project/local/lib/python3.10/dist-packages/first_project-0.0.0-py3.10.egg-info/top_level.txt
+[4.583s] -- Installing: /home/robotics/colcon_ws/install/first_project/local/lib/python3.10/dist-packages/first_project-0.0.0-py3.10.egg-info/PKG-INFO
+[4.584s] -- Installing: /home/robotics/colcon_ws/install/first_project/local/lib/python3.10/dist-packages/first_project-0.0.0-py3.10.egg-info/dependency_links.txt
+[4.584s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/local/lib/python3.10/dist-packages/first_project
+[4.584s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/local/lib/python3.10/dist-packages/first_project/libfirst_project__rosidl_generator_py.so
+[4.584s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/local/lib/python3.10/dist-packages/first_project/first_project_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[4.584s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/local/lib/python3.10/dist-packages/first_project/_first_project_s.ep.rosidl_typesupport_introspection_c.c
+[4.584s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/local/lib/python3.10/dist-packages/first_project/_first_project_s.ep.rosidl_typesupport_fastrtps_c.c
+[4.584s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/local/lib/python3.10/dist-packages/first_project/first_project_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[4.584s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/local/lib/python3.10/dist-packages/first_project/__init__.py
+[4.584s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/local/lib/python3.10/dist-packages/first_project/msg
+[4.584s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/local/lib/python3.10/dist-packages/first_project/msg/_tf_error_msg_s.c
+[4.584s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/local/lib/python3.10/dist-packages/first_project/msg/_tf_error_msg.py
+[4.584s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/local/lib/python3.10/dist-packages/first_project/msg/__init__.py
+[4.584s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/local/lib/python3.10/dist-packages/first_project/first_project_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[4.584s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/local/lib/python3.10/dist-packages/first_project/_first_project_s.ep.rosidl_typesupport_c.c
+[4.615s] Listing '/home/robotics/colcon_ws/install/first_project/local/lib/python3.10/dist-packages/first_project'...
+[4.616s] Listing '/home/robotics/colcon_ws/install/first_project/local/lib/python3.10/dist-packages/first_project/msg'...
+[4.620s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/local/lib/python3.10/dist-packages/first_project/first_project_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[4.620s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/local/lib/python3.10/dist-packages/first_project/first_project_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[4.620s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/local/lib/python3.10/dist-packages/first_project/first_project_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[4.621s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/lib/libfirst_project__rosidl_generator_py.so
+[4.621s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/ament_index/resource_index/rust_packages/first_project
+[4.621s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/rust
+[4.621s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/rust/build.rs
+[4.621s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/rust/src
+[4.622s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/rust/src/lib.rs
+[4.622s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/rust/src/msg.rs
+[4.622s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/rust/src/msg
+[4.622s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/rust/src/msg/rmw.rs
+[4.622s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/rust/Cargo.toml
+[4.622s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/msg/TfErrorMsg.idl
+[4.622s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/msg/TfErrorMsg.msg
+[4.622s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/lib/first_project/odometer
+[4.622s] -- Installing: /home/robotics/colcon_ws/install/first_project/lib/first_project/tf_error
+[4.623s] -- Set runtime path of "/home/robotics/colcon_ws/install/first_project/lib/first_project/tf_error" to ""
+[4.623s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/launch
+[4.624s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/launch/first_project.launch.py
+[4.624s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/rviz
+[4.624s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/rviz/first_project.rviz
+[4.624s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/ament_index/resource_index/package_run_dependencies/first_project
+[4.624s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/ament_index/resource_index/parent_prefix_path/first_project
+[4.624s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/environment/ament_prefix_path.sh
+[4.624s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/environment/ament_prefix_path.dsv
+[4.624s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/environment/path.sh
+[4.625s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/environment/path.dsv
+[4.625s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/local_setup.bash
+[4.625s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/local_setup.sh
+[4.625s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/local_setup.zsh
+[4.625s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/local_setup.dsv
+[4.625s] -- Installing: /home/robotics/colcon_ws/install/first_project/share/first_project/package.dsv
+[4.625s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/ament_index/resource_index/packages/first_project
+[4.626s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/export_first_project__rosidl_generator_cExport.cmake
+[4.626s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/export_first_project__rosidl_generator_cExport-noconfig.cmake
+[4.626s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/export_first_project__rosidl_typesupport_fastrtps_cExport.cmake
+[4.626s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/export_first_project__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[4.626s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/export_first_project__rosidl_generator_cppExport.cmake
+[4.626s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/export_first_project__rosidl_typesupport_fastrtps_cppExport.cmake
+[4.626s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/export_first_project__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[4.626s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/first_project__rosidl_typesupport_introspection_cExport.cmake
+[4.626s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/first_project__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[4.626s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/first_project__rosidl_typesupport_cExport.cmake
+[4.626s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/first_project__rosidl_typesupport_cExport-noconfig.cmake
+[4.626s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/first_project__rosidl_typesupport_introspection_cppExport.cmake
+[4.626s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/first_project__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[4.627s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/first_project__rosidl_typesupport_cppExport.cmake
+[4.627s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/first_project__rosidl_typesupport_cppExport-noconfig.cmake
+[4.627s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/export_first_project__rosidl_generator_pyExport.cmake
+[4.627s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/export_first_project__rosidl_generator_pyExport-noconfig.cmake
+[4.627s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/rosidl_cmake-extras.cmake
+[4.627s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/ament_cmake_export_dependencies-extras.cmake
+[4.627s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/ament_cmake_export_include_directories-extras.cmake
+[4.627s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/ament_cmake_export_libraries-extras.cmake
+[4.627s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/ament_cmake_export_targets-extras.cmake
+[4.627s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[4.627s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[4.627s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/first_projectConfig.cmake
+[4.627s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/cmake/first_projectConfig-version.cmake
+[4.627s] -- Up-to-date: /home/robotics/colcon_ws/install/first_project/share/first_project/package.xml
+[4.629s] Invoked command in '/home/robotics/colcon_ws/build/first_project' returned '0': CMAKE_PREFIX_PATH=/home/robotics/colcon_ws/install/bunker_msgs:/home/robotics/colcon_ws/install/first_project:/home/robotics/colcon_ws/install/custom_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/robotics/colcon_ws/install/bunker_msgs/lib:/home/robotics/colcon_ws/install/first_project/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/robotics/colcon_ws/build/first_project

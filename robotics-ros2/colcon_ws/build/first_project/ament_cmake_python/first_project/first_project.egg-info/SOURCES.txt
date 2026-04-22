@@ -1,0 +1,8 @@
+setup.py
+first_project/__init__.py
+first_project.egg-info/PKG-INFO
+first_project.egg-info/SOURCES.txt
+first_project.egg-info/dependency_links.txt
+first_project.egg-info/top_level.txt
+first_project/msg/__init__.py
+first_project/msg/_tf_error_msg.py

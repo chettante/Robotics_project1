@@ -1,0 +1,6 @@
+{
+  "package_name": "first_project",
+  "non_idl_tuples": [
+    "/home/robotics/colcon_ws/src/first_project:msg/TfErrorMsg.msg"
+  ]
+}

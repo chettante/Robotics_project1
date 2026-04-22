@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "first_project__rs",
+		"source" : "/home/robotics/colcon_ws/build/first_project/first_project__rs"
+	}
+}

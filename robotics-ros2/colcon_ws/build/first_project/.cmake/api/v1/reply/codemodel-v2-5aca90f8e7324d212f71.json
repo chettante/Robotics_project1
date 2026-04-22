@@ -1,0 +1,276 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-0feed65a71b459cfa666.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						17,
+						18,
+						19,
+						20
+					]
+				},
+				{
+					"build" : "first_project__py",
+					"jsonFile" : "directory-first_project__py-1e789a2218b759f9d448.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/robotics/colcon_ws/build/first_project/first_project__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				},
+				{
+					"build" : "first_project__rs",
+					"jsonFile" : "directory-first_project__rs-dc7e1a26c1da2a230e8e.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/robotics/colcon_ws/build/first_project/first_project__rs",
+					"targetIndexes" : 
+					[
+						16
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						2
+					],
+					"name" : "first_project",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_first_project_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_first_project_egg-2c28b319ae34027af7a8.json",
+					"name" : "ament_cmake_python_build_first_project_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_first_project::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_first_project-41adb77517b4a329c9a9.json",
+					"name" : "ament_cmake_python_copy_first_project",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "first_project::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-first_project-92de97859bff59670c4f.json",
+					"name" : "first_project",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "first_project__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-first_project__cpp-2b9ce7dee4383d99bdce.json",
+					"name" : "first_project__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "first_project__py::@e4bd4809ba55f41aec1f",
+					"jsonFile" : "target-first_project__py-91585abf00e57e4fcb42.json",
+					"name" : "first_project__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "first_project__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-first_project__rosidl_generator_c-184f4f3337ff7f13f3e5.json",
+					"name" : "first_project__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "first_project__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-first_project__rosidl_generator_py-0385b780453aa73bd70d.json",
+					"name" : "first_project__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "first_project__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-first_project__rosidl_typesupport_c-905c57a707511195fc70.json",
+					"name" : "first_project__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "first_project__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-first_project__rosidl_typesupport_c__pyext-4b8ba94deffbe6c73751.json",
+					"name" : "first_project__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "first_project__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-first_project__rosidl_typesupport_cpp-b28dc140c29a52daffb0.json",
+					"name" : "first_project__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "first_project__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-first_project__rosidl_typesupport_fastrtps_c-81a14dd38b92bb43735d.json",
+					"name" : "first_project__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "first_project__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-first_project__rosidl_typesupport_fastrtps_c__pyext-1a7f9d8951131a7354f2.json",
+					"name" : "first_project__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "first_project__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-first_project__rosidl_typesupport_fastrtps_cpp-2a906d6bb3fee0810313.json",
+					"name" : "first_project__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "first_project__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-first_project__rosidl_typesupport_introspection_c-759044a835329e7ce2c0.json",
+					"name" : "first_project__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "first_project__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-first_project__rosidl_typesupport_introspection_c__pyext-3a3ba6963cc9ca87de34.json",
+					"name" : "first_project__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "first_project__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-first_project__rosidl_typesupport_introspection_cpp-0c3aabf5c46656abba7d.json",
+					"name" : "first_project__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "first_project__rs::@6b120a3528dc085ed12c",
+					"jsonFile" : "target-first_project__rs-572599847ac106a76ea3.json",
+					"name" : "first_project__rs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "first_project_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-first_project_uninstall-6a24f1f2e420472b2b08.json",
+					"name" : "first_project_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "odometer::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-odometer-acd58633aabea2bcef45.json",
+					"name" : "odometer",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "tf_error::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-tf_error-bb9dc7234b60aa63d6df.json",
+					"name" : "tf_error",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-80cecda3a3e15b3bfbd3.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/robotics/colcon_ws/build/first_project",
+		"source" : "/home/robotics/colcon_ws/src/first_project"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}
